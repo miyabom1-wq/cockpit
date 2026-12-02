@@ -1,310 +1,10 @@
 {
   "schema": "vantage-us-earnings-v1",
-  "generated_at": "2026-12-01T09:29:02.056439Z",
+  "generated_at": "2026-12-02T16:18:14.260187Z",
   "source_page": "https://www.nasdaq.com/market-activity/earnings",
   "source_api": "https://api.nasdaq.com/api/calendar/earnings",
   "source_note": "Nasdaq calendar; expected dates supplied by Zacks and subject to change.",
   "events": [
-    {
-      "symbol": "AFJK",
-      "name": "Aimei Health Technology Co., Ltd",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "",
-      "market_cap": "$73,260,000"
-    },
-    {
-      "symbol": "AMBR",
-      "name": "Amber International Holding Limited",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "pre_market",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "",
-      "market_cap": "$67,831,040"
-    },
-    {
-      "symbol": "ASAN",
-      "name": "Asana, Inc.",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "after_hours",
-      "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "($0.17)",
-      "market_cap": "$2,285,121,790"
-    },
-    {
-      "symbol": "AVXL",
-      "name": "Anavex Life Sciences Corp.",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "($0.11)",
-      "market_cap": "$82,787,552"
-    },
-    {
-      "symbol": "BHP",
-      "name": "BHP Group Limited",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "",
-      "market_cap": "$186,154,795,000"
-    },
-    {
-      "symbol": "BOX",
-      "name": "Box, Inc.",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "after_hours",
-      "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "$0.09",
-      "market_cap": "$6,418,252,300"
-    },
-    {
-      "symbol": "CPRT",
-      "name": "Copart, Inc.",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "pre_market",
-      "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "$0.40",
-      "market_cap": "$30,755,749,900"
-    },
-    {
-      "symbol": "CRDO",
-      "name": "Credo Technology Group Holding Ltd",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "after_hours",
-      "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "$1.03",
-      "market_cap": "$21,721,604,100"
-    },
-    {
-      "symbol": "CRNC",
-      "name": "Cerence Inc.",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "after_hours",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "$0.03",
-      "market_cap": "$300,328,896"
-    },
-    {
-      "symbol": "CTRN",
-      "name": "Citi Trends, Inc.",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "pre_market",
-      "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "",
-      "market_cap": "$371,522,368"
-    },
-    {
-      "symbol": "DAVA",
-      "name": "Endava plc",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "$0.03",
-      "market_cap": "$71,712,432"
-    },
-    {
-      "symbol": "DRVN",
-      "name": "Driven Brands Holdings Inc.",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "$0.27",
-      "market_cap": "$1,840,349,820"
-    },
-    {
-      "symbol": "EVTL",
-      "name": "Vertical Aerospace Ltd.",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "($0.29)",
-      "market_cap": "$53,526,260"
-    },
-    {
-      "symbol": "GTLB",
-      "name": "GitLab Inc.",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "after_hours",
-      "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "($0.09)",
-      "market_cap": "$7,591,962,100"
-    },
-    {
-      "symbol": "HERE",
-      "name": "Here Group Limited",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "",
-      "market_cap": "$79,863,088"
-    },
-    {
-      "symbol": "HQY",
-      "name": "HealthEquity, Inc.",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "after_hours",
-      "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "$0.96",
-      "market_cap": "$8,006,013,400"
-    },
-    {
-      "symbol": "MDB",
-      "name": "MongoDB, Inc.",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "after_hours",
-      "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "$0.08",
-      "market_cap": "$25,787,695,100"
-    },
-    {
-      "symbol": "MRVL",
-      "name": "Marvell Technology, Inc.",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "after_hours",
-      "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "$0.79",
-      "market_cap": "$123,239,522,000"
-    },
-    {
-      "symbol": "NCNO",
-      "name": "nCino, Inc.",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "after_hours",
-      "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "$0.16",
-      "market_cap": "$2,305,048,580"
-    },
-    {
-      "symbol": "NIO",
-      "name": "NIO Inc.",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "pre_market",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "($0.03)",
-      "market_cap": "$7,141,151,200"
-    },
-    {
-      "symbol": "NTAP",
-      "name": "NetApp, Inc.",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "after_hours",
-      "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "$2.14",
-      "market_cap": "$33,915,670,500"
-    },
-    {
-      "symbol": "OKTA",
-      "name": "Okta, Inc.",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "after_hours",
-      "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "$0.43",
-      "market_cap": "$36,268,351,000"
-    },
-    {
-      "symbol": "OOMA",
-      "name": "Ooma, Inc.",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "after_hours",
-      "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "$0.21",
-      "market_cap": "$491,004,000"
-    },
-    {
-      "symbol": "PSHG",
-      "name": "Performance Shipping Inc.",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "",
-      "market_cap": "$23,557,612"
-    },
-    {
-      "symbol": "RGCO",
-      "name": "RGC Resources Inc.",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "after_hours",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "",
-      "market_cap": "$226,104,368"
-    },
-    {
-      "symbol": "TCOM",
-      "name": "Trip.com Group Limited",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "after_hours",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "$1.07",
-      "market_cap": "$25,622,706,200"
-    },
-    {
-      "symbol": "VLGEA",
-      "name": "Village Super Market, Inc.",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "",
-      "market_cap": "$598,619,840"
-    },
-    {
-      "symbol": "VSTS",
-      "name": "Vestis Corporation",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "pre_market",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "$0.17",
-      "market_cap": "$1,986,366,340"
-    },
-    {
-      "symbol": "YRD",
-      "name": "Yiren Digital Ltd.",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "",
-      "market_cap": "$21,460,920"
-    },
-    {
-      "symbol": "ZENA",
-      "name": "ZenaTech, Inc.",
-      "date": "2026-12-01",
-      "time": "2026-12-01T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "($0.18)",
-      "market_cap": "$99,593,264"
-    },
     {
       "symbol": "AACG",
       "name": "ATA Creativity Global",
@@ -313,7 +13,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$29,432,682"
+      "market_cap": "$33,136,586"
     },
     {
       "symbol": "AEO",
@@ -323,7 +23,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.49",
-      "market_cap": "$3,795,535,870"
+      "market_cap": "$3,696,667,650"
     },
     {
       "symbol": "AEXA",
@@ -343,7 +43,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.58)",
-      "market_cap": "$1,643,170,180"
+      "market_cap": "$1,734,814,590"
     },
     {
       "symbol": "ALAR",
@@ -353,7 +53,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$6,996,705"
+      "market_cap": "$6,983,654"
     },
     {
       "symbol": "AOUT",
@@ -362,8 +62,8 @@
       "time": "2026-12-02T12:00:00.000Z",
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "$0.38",
-      "market_cap": "$230,716,000"
+      "eps_forecast": "$0.33",
+      "market_cap": "$225,225,760"
     },
     {
       "symbol": "BLBD",
@@ -373,7 +73,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "$1.33",
-      "market_cap": "$1,786,155,650"
+      "market_cap": "$1,824,712,580"
     },
     {
       "symbol": "BMO",
@@ -383,7 +83,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$2.66",
-      "market_cap": "$109,923,140,000"
+      "market_cap": "$108,524,773,000"
     },
     {
       "symbol": "BNS",
@@ -393,7 +93,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$1.54",
-      "market_cap": "$103,647,707,000"
+      "market_cap": "$103,306,600,000"
     },
     {
       "symbol": "BRLS",
@@ -403,7 +103,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$17,168,498"
+      "market_cap": "$17,170,644"
     },
     {
       "symbol": "BRTX",
@@ -413,7 +113,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "($2.60)",
-      "market_cap": "$1,698,787"
+      "market_cap": "$1,671,165"
     },
     {
       "symbol": "CAAS",
@@ -423,7 +123,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$121,587,928"
+      "market_cap": "$126,264,384"
     },
     {
       "symbol": "CBRL",
@@ -433,7 +133,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0",
-      "market_cap": "$1,711,972,610"
+      "market_cap": "$1,714,431,360"
     },
     {
       "symbol": "CETY",
@@ -443,7 +143,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$11,022,492"
+      "market_cap": "$10,816,885"
     },
     {
       "symbol": "CRM",
@@ -453,17 +153,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$2.41",
-      "market_cap": "$163,126,837,000"
-    },
-    {
-      "symbol": "CTRM",
-      "name": "Castor Maritime Inc.",
-      "date": "2026-12-02",
-      "time": "2026-12-02T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "",
-      "market_cap": "$10,242,095"
+      "market_cap": "$160,065,274,000"
     },
     {
       "symbol": "CXM",
@@ -473,7 +163,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.05",
-      "market_cap": "$1,611,269,120"
+      "market_cap": "$1,539,296,000"
     },
     {
       "symbol": "DCI",
@@ -483,7 +173,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.97",
-      "market_cap": "$9,823,383,600"
+      "market_cap": "$9,911,475,200"
     },
     {
       "symbol": "DSGX",
@@ -493,7 +183,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.61",
-      "market_cap": "$7,830,161,900"
+      "market_cap": "$7,942,339,100"
     },
     {
       "symbol": "EDVA",
@@ -503,7 +193,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$1,829,976"
+      "market_cap": "$1,893,463"
     },
     {
       "symbol": "EH",
@@ -513,7 +203,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$195,681,040"
+      "market_cap": "$190,371,856"
     },
     {
       "symbol": "EOCN",
@@ -523,7 +213,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$1,978,974"
+      "market_cap": "$2,124,793"
     },
     {
       "symbol": "FIVE",
@@ -532,8 +222,8 @@
       "time": "2026-12-02T12:00:00.000Z",
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "$1.17",
-      "market_cap": "$11,844,325,400"
+      "eps_forecast": "$1.18",
+      "market_cap": "$11,739,722,800"
     },
     {
       "symbol": "HNNA",
@@ -543,7 +233,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$78,174,616"
+      "market_cap": "$78,965,056"
     },
     {
       "symbol": "KEN",
@@ -553,17 +243,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$2,884,199,680"
-    },
-    {
-      "symbol": "LEE",
-      "name": "Lee Enterprises, Incorporated",
-      "date": "2026-12-02",
-      "time": "2026-12-02T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "",
-      "market_cap": "$154,483,872"
+      "market_cap": "$3,183,823,100"
     },
     {
       "symbol": "LITB",
@@ -573,7 +253,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$54,445,368"
+      "market_cap": "$51,289,112"
     },
     {
       "symbol": "M",
@@ -583,7 +263,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.16)",
-      "market_cap": "$6,377,933,800"
+      "market_cap": "$6,471,957,500"
     },
     {
       "symbol": "MEI",
@@ -593,7 +273,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.32)",
-      "market_cap": "$397,442,336"
+      "market_cap": "$416,334,208"
     },
     {
       "symbol": "NTSK",
@@ -603,7 +283,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.21)",
-      "market_cap": "$11,644,750,800"
+      "market_cap": "$11,313,795,100"
     },
     {
       "symbol": "NWCL",
@@ -613,17 +293,17 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$855,866,240"
+      "market_cap": "$802,374,590"
     },
     {
       "symbol": "OPHI",
-      "name": "CollPlant Biotechnologies Ltd.",
+      "name": "OptiPhi Computing Ltd.",
       "date": "2026-12-02",
       "time": "2026-12-02T12:00:00.000Z",
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$11,854,455"
+      "market_cap": "$14,485,170"
     },
     {
       "symbol": "PHR",
@@ -633,17 +313,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.13",
-      "market_cap": "$783,956,030"
-    },
-    {
-      "symbol": "PTIV",
-      "name": "Pineapple Financial Inc.",
-      "date": "2026-12-02",
-      "time": "2026-12-02T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Aug/2026",
-      "eps_forecast": "",
-      "market_cap": "$13,883,996"
+      "market_cap": "$768,438,270"
     },
     {
       "symbol": "REBN",
@@ -653,7 +323,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$7,509,850"
+      "market_cap": "$7,587,431"
     },
     {
       "symbol": "SIG",
@@ -663,7 +333,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.84",
-      "market_cap": "$4,064,693,250"
+      "market_cap": "$4,137,112,830"
     },
     {
       "symbol": "SJ",
@@ -673,7 +343,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$44,585,904"
+      "market_cap": "$46,284,416"
     },
     {
       "symbol": "SNOW",
@@ -683,27 +353,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.32)",
-      "market_cap": "$97,475,109,000"
-    },
-    {
-      "symbol": "SRTM",
-      "name": "Stratum Holdings Corp.",
-      "date": "2026-12-02",
-      "time": "2026-12-02T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "",
-      "market_cap": "$146,264"
-    },
-    {
-      "symbol": "SY",
-      "name": "So-Young International Inc.",
-      "date": "2026-12-02",
-      "time": "2026-12-02T12:00:00.000Z",
-      "timing": "pre_market",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "",
-      "market_cap": "$174,525,776"
+      "market_cap": "$105,741,214,000"
     },
     {
       "symbol": "TLYS",
@@ -713,7 +363,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.09",
-      "market_cap": "$125,407,784"
+      "market_cap": "$123,572,552"
     },
     {
       "symbol": "UCFI",
@@ -733,17 +383,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$6,410,328,600"
-    },
-    {
-      "symbol": "WDH",
-      "name": "Waterdrop Inc.",
-      "date": "2026-12-02",
-      "time": "2026-12-02T12:00:00.000Z",
-      "timing": "pre_market",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "",
-      "market_cap": "$366,488,000"
+      "market_cap": "$6,503,909,900"
     },
     {
       "symbol": "YB",
@@ -753,7 +393,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$530,360,064"
+      "market_cap": "$517,480,672"
     },
     {
       "symbol": "AGX",
@@ -763,7 +403,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$3.39",
-      "market_cap": "$4,116,075,010"
+      "market_cap": "$4,336,904,700"
     },
     {
       "symbol": "BBW",
@@ -773,7 +413,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.42",
-      "market_cap": "$350,361,888"
+      "market_cap": "$330,404,576"
     },
     {
       "symbol": "BF.A",
@@ -783,7 +423,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$13,839,346,700"
+      "market_cap": "$13,476,843,500"
     },
     {
       "symbol": "BF.B",
@@ -793,17 +433,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.46",
-      "market_cap": "$13,839,346,700"
-    },
-    {
-      "symbol": "BNR",
-      "name": "Burning Rock Biotech Limited",
-      "date": "2026-12-03",
-      "time": "2026-12-03T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "",
-      "market_cap": "$149,758,064"
+      "market_cap": "$13,476,843,500"
     },
     {
       "symbol": "BZAI",
@@ -813,7 +443,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "($0.17)",
-      "market_cap": "$22,535,084"
+      "market_cap": "$24,826,296"
     },
     {
       "symbol": "CAL",
@@ -823,7 +453,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.60",
-      "market_cap": "$418,890,432"
+      "market_cap": "$369,893,344"
     },
     {
       "symbol": "CHPT",
@@ -833,7 +463,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.99)",
-      "market_cap": "$240,578,896"
+      "market_cap": "$256,957,600"
     },
     {
       "symbol": "CM",
@@ -843,7 +473,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$1.73",
-      "market_cap": "$93,970,145,000"
+      "market_cap": "$93,759,799,000"
     },
     {
       "symbol": "COO",
@@ -853,17 +483,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$1.07",
-      "market_cap": "$11,842,871,300"
-    },
-    {
-      "symbol": "CRMT",
-      "name": "America's Car-Mart, Inc.",
-      "date": "2026-12-03",
-      "time": "2026-12-03T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "",
-      "market_cap": "$2,426,497"
+      "market_cap": "$11,162,116,100"
     },
     {
       "symbol": "CSIQ",
@@ -873,7 +493,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "($1.05)",
-      "market_cap": "$372,991,968"
+      "market_cap": "$359,428,640"
     },
     {
       "symbol": "CURV",
@@ -883,7 +503,17 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.01",
-      "market_cap": "$226,363,120"
+      "market_cap": "$233,343,472"
+    },
+    {
+      "symbol": "DDC",
+      "name": "DDC Enterprise Limited",
+      "date": "2026-12-03",
+      "time": "2026-12-03T12:00:00.000Z",
+      "timing": "pre_market",
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": "",
+      "market_cap": "$13,469,309"
     },
     {
       "symbol": "DG",
@@ -893,7 +523,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$1.40",
-      "market_cap": "$30,630,434,800"
+      "market_cap": "$29,657,516,000"
     },
     {
       "symbol": "DOCU",
@@ -903,7 +533,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.53",
-      "market_cap": "$15,084,897,300"
+      "market_cap": "$14,546,617,300"
     },
     {
       "symbol": "DOO",
@@ -913,7 +543,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.56",
-      "market_cap": "$4,383,081,500"
+      "market_cap": "$4,372,498,900"
     },
     {
       "symbol": "DOYU",
@@ -923,7 +553,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$100,193,808"
+      "market_cap": "$96,270,560"
     },
     {
       "symbol": "DSC",
@@ -933,7 +563,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "($0.11)",
-      "market_cap": "$99,644,256"
+      "market_cap": "$96,890,272"
     },
     {
       "symbol": "DTSS",
@@ -943,7 +573,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$6,558,993"
+      "market_cap": "$7,069,634"
     },
     {
       "symbol": "DXLG",
@@ -953,7 +583,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$23,079,028"
+      "market_cap": "$25,636,554"
     },
     {
       "symbol": "GCO",
@@ -963,7 +593,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.88",
-      "market_cap": "$332,178,656"
+      "market_cap": "$311,403,968"
     },
     {
       "symbol": "GWRE",
@@ -973,7 +603,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.36",
-      "market_cap": "$12,453,347,300"
+      "market_cap": "$12,617,783,300"
     },
     {
       "symbol": "HOV",
@@ -983,7 +613,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$573,877,820"
+      "market_cap": "$513,623,328"
     },
     {
       "symbol": "HRL",
@@ -993,7 +623,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.38",
-      "market_cap": "$12,503,969,800"
+      "market_cap": "$12,217,787,400"
     },
     {
       "symbol": "HUBG",
@@ -1003,7 +633,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "$0.26",
-      "market_cap": "$1,402,249,980"
+      "market_cap": "$1,371,673,220"
     },
     {
       "symbol": "HUCK",
@@ -1013,7 +643,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$143,930,656"
+      "market_cap": "$147,223,184"
     },
     {
       "symbol": "ICG",
@@ -1023,7 +653,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$148,562,976"
+      "market_cap": "$135,276,848"
     },
     {
       "symbol": "IDT",
@@ -1033,7 +663,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.94",
-      "market_cap": "$1,805,846,400"
+      "market_cap": "$1,801,869,950"
     },
     {
       "symbol": "IOT",
@@ -1043,7 +673,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.03",
-      "market_cap": "$23,494,481,900"
+      "market_cap": "$23,711,154,200"
     },
     {
       "symbol": "ITP",
@@ -1053,7 +683,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$1,332,693"
+      "market_cap": "$1,427,529"
     },
     {
       "symbol": "KR",
@@ -1063,7 +693,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$1.17",
-      "market_cap": "$40,963,232,000"
+      "market_cap": "$39,161,938,000"
     },
     {
       "symbol": "LE",
@@ -1073,7 +703,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.09",
-      "market_cap": "$268,260,912"
+      "market_cap": "$269,442,688"
     },
     {
       "symbol": "LX",
@@ -1083,7 +713,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$82,558,928"
+      "market_cap": "$88,491,304"
     },
     {
       "symbol": "MNY",
@@ -1093,7 +723,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "$0",
-      "market_cap": "$23,105,272"
+      "market_cap": "$22,660,940"
     },
     {
       "symbol": "MTR",
@@ -1103,7 +733,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$4,081,262"
+      "market_cap": "$4,121,702"
     },
     {
       "symbol": "PATH",
@@ -1113,7 +743,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.10",
-      "market_cap": "$6,592,615,900"
+      "market_cap": "$6,394,576,900"
     },
     {
       "symbol": "PD",
@@ -1123,7 +753,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.19",
-      "market_cap": "$1,197,051,010"
+      "market_cap": "$1,156,939,650"
     },
     {
       "symbol": "PRT",
@@ -1133,7 +763,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$12,165,732"
+      "market_cap": "$11,988,112"
     },
     {
       "symbol": "PVH",
@@ -1143,7 +773,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$2.60",
-      "market_cap": "$4,556,110,800"
+      "market_cap": "$4,488,749,600"
     },
     {
       "symbol": "QUIT",
@@ -1153,17 +783,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "($0.19)",
-      "market_cap": "$671,210,180"
-    },
-    {
-      "symbol": "RBNE",
-      "name": "Robin Energy Ltd.",
-      "date": "2026-12-03",
-      "time": "2026-12-03T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "",
-      "market_cap": "$2,238,600"
+      "market_cap": "$700,919,490"
     },
     {
       "symbol": "REX",
@@ -1173,7 +793,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$1,139,251,460"
+      "market_cap": "$1,134,938,620"
     },
     {
       "symbol": "RY",
@@ -1183,7 +803,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$2.94",
-      "market_cap": "$259,920,085,000"
+      "market_cap": "$256,750,928,000"
     },
     {
       "symbol": "S",
@@ -1193,7 +813,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.11)",
-      "market_cap": "$8,802,161,700"
+      "market_cap": "$9,038,835,700"
     },
     {
       "symbol": "SAIC",
@@ -1203,7 +823,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$2.33",
-      "market_cap": "$6,335,760,400"
+      "market_cap": "$6,192,051,700"
     },
     {
       "symbol": "SEGG",
@@ -1213,7 +833,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$2,776,201"
+      "market_cap": "$2,944,430"
     },
     {
       "symbol": "SHPH",
@@ -1223,7 +843,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$18,220,198"
+      "market_cap": "$18,915,844"
     },
     {
       "symbol": "SWBI",
@@ -1233,7 +853,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$811,273,090"
+      "market_cap": "$843,573,250"
     },
     {
       "symbol": "TD",
@@ -1243,17 +863,17 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$1.76",
-      "market_cap": "$190,215,324,000"
+      "market_cap": "$188,289,434,000"
     },
     {
       "symbol": "TPCS",
       "name": "TechPrecision Corporation",
       "date": "2026-12-03",
       "time": "2026-12-03T12:00:00.000Z",
-      "timing": "unspecified",
+      "timing": "after_hours",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$47,322,328"
+      "market_cap": "$49,855,644"
     },
     {
       "symbol": "TTAN",
@@ -1263,7 +883,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.20)",
-      "market_cap": "$7,565,013,000"
+      "market_cap": "$7,342,172,200"
     },
     {
       "symbol": "ULTA",
@@ -1272,8 +892,8 @@
       "time": "2026-12-03T12:00:00.000Z",
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "$5.65",
-      "market_cap": "$27,471,675,400"
+      "eps_forecast": "$5.71",
+      "market_cap": "$27,563,175,900"
     },
     {
       "symbol": "VEEV",
@@ -1283,7 +903,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$1.68",
-      "market_cap": "$43,974,443,000"
+      "market_cap": "$43,020,800,000"
     },
     {
       "symbol": "VSXY",
@@ -1292,8 +912,8 @@
       "time": "2026-12-03T12:00:00.000Z",
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "$0.04",
-      "market_cap": "$7,516,165,600"
+      "eps_forecast": "$0.05",
+      "market_cap": "$7,901,425,700"
     },
     {
       "symbol": "WLTH",
@@ -1303,27 +923,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.09",
-      "market_cap": "$1,541,461,500"
-    },
-    {
-      "symbol": "WLY",
-      "name": "John Wiley & Sons, Inc.",
-      "date": "2026-12-03",
-      "time": "2026-12-03T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "$1.24",
-      "market_cap": "$2,385,381,120"
-    },
-    {
-      "symbol": "WLYB",
-      "name": "John Wiley & Sons, Inc.",
-      "date": "2026-12-03",
-      "time": "2026-12-03T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "",
-      "market_cap": "$2,385,381,120"
+      "market_cap": "$1,572,696,700"
     },
     {
       "symbol": "ZUMZ",
@@ -1333,7 +933,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.07",
-      "market_cap": "$222,447,200"
+      "market_cap": "$221,374,048"
     },
     {
       "symbol": "AAME",
@@ -1343,7 +943,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$26,108,528"
+      "market_cap": "$25,496,610"
     },
     {
       "symbol": "AREC",
@@ -1353,7 +953,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "($0.08)",
-      "market_cap": "$100,387,808"
+      "market_cap": "$145,520,592"
     },
     {
       "symbol": "CELU",
@@ -1363,7 +963,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$20,054,520"
+      "market_cap": "$21,420,692"
     },
     {
       "symbol": "CMCM",
@@ -1373,7 +973,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$53,310,684"
+      "market_cap": "$58,610,576"
     },
     {
       "symbol": "ENLV",
@@ -1383,7 +983,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "($4.48)",
-      "market_cap": "$2,524,248"
+      "market_cap": "$2,658,110"
     },
     {
       "symbol": "JFIN",
@@ -1393,7 +993,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$64,365,344"
+      "market_cap": "$64,888,636"
     },
     {
       "symbol": "KNOP",
@@ -1403,17 +1003,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "$0.06",
-      "market_cap": "$303,279,680"
-    },
-    {
-      "symbol": "KT",
-      "name": "KT Corporation",
-      "date": "2026-12-04",
-      "time": "2026-12-04T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "",
-      "market_cap": "$8,091,150,300"
+      "market_cap": "$324,149,088"
     },
     {
       "symbol": "NORD",
@@ -1423,7 +1013,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$63,432,828"
+      "market_cap": "$50,099,816"
     },
     {
       "symbol": "PVL",
@@ -1433,7 +1023,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$61,710,000"
+      "market_cap": "$62,370,000"
     },
     {
       "symbol": "SCLX",
@@ -1443,7 +1033,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$7,720,137"
+      "market_cap": "$13,758,660"
     },
     {
       "symbol": "SIDU",
@@ -1453,7 +1043,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$108,311,096"
+      "market_cap": "$120,458,136"
     },
     {
       "symbol": "TORO",
@@ -1463,7 +1053,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$114,391,384"
+      "market_cap": "$116,464,944"
     },
     {
       "symbol": "TOUR",
@@ -1473,7 +1063,87 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$40,739,088"
+      "market_cap": "$40,847,728"
+    },
+    {
+      "symbol": "AIV",
+      "name": "Apartment Investment and Management Company",
+      "date": "2026-12-07",
+      "time": "2026-12-07T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": "",
+      "market_cap": "$199,843,584"
+    },
+    {
+      "symbol": "CBAT",
+      "name": "CBAK Energy Technology Limited",
+      "date": "2026-12-07",
+      "time": "2026-12-07T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": "",
+      "market_cap": "$87,351,608"
+    },
+    {
+      "symbol": "CURR",
+      "name": "Currenc Group Inc.",
+      "date": "2026-12-07",
+      "time": "2026-12-07T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": "",
+      "market_cap": "$233,546,320"
+    },
+    {
+      "symbol": "GDC",
+      "name": "GD Culture Group Limited",
+      "date": "2026-12-07",
+      "time": "2026-12-07T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": "",
+      "market_cap": "$3,142,688"
+    },
+    {
+      "symbol": "GDEV",
+      "name": "GDEV Inc.",
+      "date": "2026-12-07",
+      "time": "2026-12-07T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": "$1.33",
+      "market_cap": "$152,282,608"
+    },
+    {
+      "symbol": "HTT",
+      "name": "High Templar Tech Limited",
+      "date": "2026-12-07",
+      "time": "2026-12-07T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": "",
+      "market_cap": "$225,161,088"
+    },
+    {
+      "symbol": "IPST",
+      "name": "IP Strategy Holdings, Inc.",
+      "date": "2026-12-07",
+      "time": "2026-12-07T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": "",
+      "market_cap": "$1,464,022"
+    },
+    {
+      "symbol": "LOT",
+      "name": "Lotus Technology Inc.",
+      "date": "2026-12-07",
+      "time": "2026-12-07T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": "",
+      "market_cap": "$128,417,976"
     },
     {
       "symbol": "MOMO",
@@ -1483,7 +1153,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$638,268,800"
+      "market_cap": "$633,836,350"
     },
     {
       "symbol": "ODC",
@@ -1493,7 +1163,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$976,165,630"
+      "market_cap": "$955,614,720"
     },
     {
       "symbol": "TOL",
@@ -1502,18 +1172,18 @@
       "time": "2026-12-07T12:00:00.000Z",
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "$4.89",
-      "market_cap": "$14,242,240,500"
+      "eps_forecast": "$4.88",
+      "market_cap": "$13,583,389,700"
     },
     {
-      "symbol": "TRX",
-      "name": "TRX Gold Corporation",
-      "date": "2026-12-07",
-      "time": "2026-12-07T12:00:00.000Z",
+      "symbol": "AFJK",
+      "name": "Aimei Health Technology Co., Ltd",
+      "date": "2026-12-08",
+      "time": "2026-12-08T12:00:00.000Z",
       "timing": "unspecified",
-      "fiscal_quarter_ending": "Aug/2026",
-      "eps_forecast": "$0.02",
-      "market_cap": "$261,575,360"
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": "",
+      "market_cap": "$72,000,000"
     },
     {
       "symbol": "ALZN",
@@ -1523,7 +1193,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.23)",
-      "market_cap": "$4,922,237"
+      "market_cap": "$5,067,009"
     },
     {
       "symbol": "ANTA",
@@ -1533,7 +1203,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "$0.09",
-      "market_cap": "$44,744,000"
+      "market_cap": "$47,752,000"
     },
     {
       "symbol": "ARQQ",
@@ -1543,7 +1213,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$239,544,192"
+      "market_cap": "$271,477,600"
     },
     {
       "symbol": "ASO",
@@ -1553,7 +1223,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$1.21",
-      "market_cap": "$4,549,448,700"
+      "market_cap": "$4,251,406,590"
     },
     {
       "symbol": "AVAV",
@@ -1563,7 +1233,17 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.46",
-      "market_cap": "$4,867,607,000"
+      "market_cap": "$5,230,975,000"
+    },
+    {
+      "symbol": "AVXL",
+      "name": "Anavex Life Sciences Corp.",
+      "date": "2026-12-08",
+      "time": "2026-12-08T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": "($0.11)",
+      "market_cap": "$90,184,760"
     },
     {
       "symbol": "AZO",
@@ -1573,7 +1253,17 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$36.04",
-      "market_cap": "$54,708,044,000"
+      "market_cap": "$51,839,713,000"
+    },
+    {
+      "symbol": "BHP",
+      "name": "BHP Group Limited",
+      "date": "2026-12-08",
+      "time": "2026-12-08T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": "",
+      "market_cap": "$188,325,249,000"
     },
     {
       "symbol": "BNED",
@@ -1582,8 +1272,8 @@
       "time": "2026-12-08T12:00:00.000Z",
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "$0.67",
-      "market_cap": "$432,272,288"
+      "eps_forecast": "$0.82",
+      "market_cap": "$439,898,592"
     },
     {
       "symbol": "BRC",
@@ -1593,7 +1283,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$3,590,603,780"
+      "market_cap": "$3,531,510,780"
     },
     {
       "symbol": "BRZE",
@@ -1603,7 +1293,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.22)",
-      "market_cap": "$5,282,811,900"
+      "market_cap": "$5,294,170,100"
     },
     {
       "symbol": "CASY",
@@ -1612,8 +1302,8 @@
       "time": "2026-12-08T12:00:00.000Z",
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "$5.92",
-      "market_cap": "$26,427,258,900"
+      "eps_forecast": "$5.80",
+      "market_cap": "$25,559,803,900"
     },
     {
       "symbol": "CNM",
@@ -1623,7 +1313,17 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.86",
-      "market_cap": "$8,503,654,400"
+      "market_cap": "$8,172,194,800"
+    },
+    {
+      "symbol": "DAVA",
+      "name": "Endava plc",
+      "date": "2026-12-08",
+      "time": "2026-12-08T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": "$0.03",
+      "market_cap": "$86,924,168"
     },
     {
       "symbol": "DBI",
@@ -1633,7 +1333,17 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.30",
-      "market_cap": "$316,965,120"
+      "market_cap": "$254,594,560"
+    },
+    {
+      "symbol": "DRVN",
+      "name": "Driven Brands Holdings Inc.",
+      "date": "2026-12-08",
+      "time": "2026-12-08T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": "$0.27",
+      "market_cap": "$1,809,828,610"
     },
     {
       "symbol": "ESOA",
@@ -1643,7 +1353,17 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "$0.21",
-      "market_cap": "$160,095,776"
+      "market_cap": "$166,066,704"
+    },
+    {
+      "symbol": "EVTL",
+      "name": "Vertical Aerospace Ltd.",
+      "date": "2026-12-08",
+      "time": "2026-12-08T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": "($0.29)",
+      "market_cap": "$60,103,272"
     },
     {
       "symbol": "FRGT",
@@ -1653,7 +1373,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$975,055"
+      "market_cap": "$840,710"
     },
     {
       "symbol": "GENC",
@@ -1663,7 +1383,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$251,086,432"
+      "market_cap": "$250,939,856"
     },
     {
       "symbol": "GIII",
@@ -1673,7 +1393,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$1.42",
-      "market_cap": "$1,357,899,010"
+      "market_cap": "$1,321,882,750"
     },
     {
       "symbol": "GLOO",
@@ -1683,7 +1403,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.12)",
-      "market_cap": "$220,132,160"
+      "market_cap": "$252,625,680"
     },
     {
       "symbol": "GME",
@@ -1693,17 +1413,17 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.20",
-      "market_cap": "$13,288,556,500"
+      "market_cap": "$12,920,270,800"
     },
     {
       "symbol": "KFY",
       "name": "Korn Ferry",
       "date": "2026-12-08",
       "time": "2026-12-08T12:00:00.000Z",
-      "timing": "unspecified",
+      "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$1.36",
-      "market_cap": "$4,106,099,200"
+      "market_cap": "$3,875,315,200"
     },
     {
       "symbol": "LULU",
@@ -1713,7 +1433,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.98",
-      "market_cap": "$11,405,214,700"
+      "market_cap": "$10,970,167,300"
     },
     {
       "symbol": "MAMA",
@@ -1723,7 +1443,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.06",
-      "market_cap": "$524,751,328"
+      "market_cap": "$543,610,300"
     },
     {
       "symbol": "MIND",
@@ -1733,7 +1453,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$21,450,170"
+      "market_cap": "$24,131,440"
     },
     {
       "symbol": "NAVN",
@@ -1743,7 +1463,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.01)",
-      "market_cap": "$7,343,576,100"
+      "market_cap": "$7,648,256,000"
     },
     {
       "symbol": "OLLI",
@@ -1753,17 +1473,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.77",
-      "market_cap": "$5,487,594,000"
-    },
-    {
-      "symbol": "PLAY",
-      "name": "Dave & Buster's Entertainment, Inc.",
-      "date": "2026-12-08",
-      "time": "2026-12-08T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "($1.46)",
-      "market_cap": "$219,433,056"
+      "market_cap": "$5,605,210,600"
     },
     {
       "symbol": "SAIL",
@@ -1773,7 +1483,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.08",
-      "market_cap": "$13,427,842,000"
+      "market_cap": "$13,370,750,000"
     },
     {
       "symbol": "SNPS",
@@ -1783,7 +1493,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$3.09",
-      "market_cap": "$80,500,810,000"
+      "market_cap": "$83,538,248,000"
     },
     {
       "symbol": "SUNB",
@@ -1793,7 +1503,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$1.16",
-      "market_cap": "$31,400,284,200"
+      "market_cap": "$33,629,405,200"
     },
     {
       "symbol": "THO",
@@ -1803,7 +1513,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.17",
-      "market_cap": "$4,119,991,300"
+      "market_cap": "$3,869,384,960"
     },
     {
       "symbol": "UNFI",
@@ -1813,7 +1523,17 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.67",
-      "market_cap": "$3,092,596,990"
+      "market_cap": "$2,827,844,610"
+    },
+    {
+      "symbol": "VERU",
+      "name": "Veru Inc.",
+      "date": "2026-12-08",
+      "time": "2026-12-08T12:00:00.000Z",
+      "timing": "pre_market",
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": "($0.34)",
+      "market_cap": "$36,828,692"
     },
     {
       "symbol": "VNCE",
@@ -1823,7 +1543,27 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.36",
-      "market_cap": "$158,832,064"
+      "market_cap": "$154,560,304"
+    },
+    {
+      "symbol": "WLY",
+      "name": "John Wiley & Sons, Inc.",
+      "date": "2026-12-08",
+      "time": "2026-12-08T12:00:00.000Z",
+      "timing": "pre_market",
+      "fiscal_quarter_ending": "Oct/2026",
+      "eps_forecast": "$1.24",
+      "market_cap": "$2,369,644,290"
+    },
+    {
+      "symbol": "WLYB",
+      "name": "John Wiley & Sons, Inc.",
+      "date": "2026-12-08",
+      "time": "2026-12-08T12:00:00.000Z",
+      "timing": "pre_market",
+      "fiscal_quarter_ending": "Oct/2026",
+      "eps_forecast": "",
+      "market_cap": "$2,369,644,290"
     },
     {
       "symbol": "WOOF",
@@ -1833,7 +1573,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0",
-      "market_cap": "$716,048,380"
+      "market_cap": "$661,628,740"
     },
     {
       "symbol": "YEXT",
@@ -1843,7 +1583,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.12",
-      "market_cap": "$761,948,480"
+      "market_cap": "$768,884,290"
     },
     {
       "symbol": "YQ",
@@ -1853,7 +1593,27 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "($0.15)",
-      "market_cap": "$29,093,244"
+      "market_cap": "$28,550,460"
+    },
+    {
+      "symbol": "YRD",
+      "name": "Yiren Digital Ltd.",
+      "date": "2026-12-08",
+      "time": "2026-12-08T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": "",
+      "market_cap": "$29,404,872"
+    },
+    {
+      "symbol": "ZENA",
+      "name": "ZenaTech, Inc.",
+      "date": "2026-12-08",
+      "time": "2026-12-08T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": "($0.18)",
+      "market_cap": "$92,452,160"
     },
     {
       "symbol": "ADBE",
@@ -1863,7 +1623,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$5.11",
-      "market_cap": "$91,380,269,000"
+      "market_cap": "$86,846,087,000"
     },
     {
       "symbol": "ASYS",
@@ -1873,7 +1633,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "$0.12",
-      "market_cap": "$202,743,808"
+      "market_cap": "$228,655,792"
     },
     {
       "symbol": "AVGO",
@@ -1883,7 +1643,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$3.45",
-      "market_cap": "$1,490,995,510,000"
+      "market_cap": "$1,631,913,120,000"
     },
     {
       "symbol": "CGNT",
@@ -1893,7 +1653,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.05",
-      "market_cap": "$605,244,100"
+      "market_cap": "$601,549,120"
     },
     {
       "symbol": "CHWY",
@@ -1903,7 +1663,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.20",
-      "market_cap": "$8,187,257,900"
+      "market_cap": "$7,805,427,200"
     },
     {
       "symbol": "CPB",
@@ -1913,7 +1673,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.44",
-      "market_cap": "$7,208,332,300"
+      "market_cap": "$6,975,709,700"
     },
     {
       "symbol": "CULP",
@@ -1923,7 +1683,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.02)",
-      "market_cap": "$41,389,804"
+      "market_cap": "$41,899,216"
     },
     {
       "symbol": "DAKT",
@@ -1933,17 +1693,17 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.31",
-      "market_cap": "$899,813,500"
+      "market_cap": "$910,874,820"
     },
     {
       "symbol": "DLHC",
       "name": "DLH Holdings Corp.",
       "date": "2026-12-09",
       "time": "2026-12-09T12:00:00.000Z",
-      "timing": "unspecified",
+      "timing": "after_hours",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "($0.28)",
-      "market_cap": "$37,826,820"
+      "market_cap": "$36,232,588"
     },
     {
       "symbol": "ELVA",
@@ -1953,7 +1713,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "$0",
-      "market_cap": "$188,126,448"
+      "market_cap": "$204,913,520"
     },
     {
       "symbol": "JACK",
@@ -1963,7 +1723,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "$0.44",
-      "market_cap": "$278,292,064"
+      "market_cap": "$284,045,888"
     },
     {
       "symbol": "JILL",
@@ -1973,7 +1733,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.59",
-      "market_cap": "$295,327,360"
+      "market_cap": "$304,691,040"
     },
     {
       "symbol": "KEQU",
@@ -1983,7 +1743,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$97,457,376"
+      "market_cap": "$96,733,544"
     },
     {
       "symbol": "MTN",
@@ -1993,7 +1753,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($5.42)",
-      "market_cap": "$5,110,110,200"
+      "market_cap": "$4,829,013,000"
     },
     {
       "symbol": "NTRB",
@@ -2003,7 +1763,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$59,076,620"
+      "market_cap": "$55,916,144"
     },
     {
       "symbol": "OXM",
@@ -2013,7 +1773,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($1.30)",
-      "market_cap": "$400,519,040"
+      "market_cap": "$382,095,776"
     },
     {
       "symbol": "PLAB",
@@ -2023,7 +1783,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.47",
-      "market_cap": "$1,578,174,210"
+      "market_cap": "$1,652,510,590"
     },
     {
       "symbol": "PPIH",
@@ -2033,7 +1793,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$216,270,768"
+      "market_cap": "$228,645,488"
     },
     {
       "symbol": "SKIL",
@@ -2043,7 +1803,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$1.11",
-      "market_cap": "$17,381,848"
+      "market_cap": "$16,380,799"
     },
     {
       "symbol": "SPWH",
@@ -2053,7 +1813,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.12",
-      "market_cap": "$51,275,320"
+      "market_cap": "$53,036,684"
     },
     {
       "symbol": "UEC",
@@ -2063,7 +1823,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.09)",
-      "market_cap": "$2,963,596,290"
+      "market_cap": "$3,166,786,050"
     },
     {
       "symbol": "USAU",
@@ -2073,7 +1833,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.42)",
-      "market_cap": "$133,386,312"
+      "market_cap": "$135,535,040"
     },
     {
       "symbol": "VRSA",
@@ -2083,7 +1843,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.35",
-      "market_cap": "$1,417,924,480"
+      "market_cap": "$1,368,100,990"
     },
     {
       "symbol": "BCTX",
@@ -2093,7 +1853,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$33,223,672"
+      "market_cap": "$33,402,552"
     },
     {
       "symbol": "BIRK",
@@ -2103,7 +1863,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "$0.51",
-      "market_cap": "$5,995,732,500"
+      "market_cap": "$5,612,639,700"
     },
     {
       "symbol": "CIEN",
@@ -2113,7 +1873,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$1.77",
-      "market_cap": "$36,385,231,000"
+      "market_cap": "$41,990,922,000"
     },
     {
       "symbol": "CIIT",
@@ -2123,7 +1883,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$1,468,208"
+      "market_cap": "$1,598,453"
     },
     {
       "symbol": "CMTL",
@@ -2133,7 +1893,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.27)",
-      "market_cap": "$28,455,608"
+      "market_cap": "$31,945,502"
     },
     {
       "symbol": "COST",
@@ -2143,7 +1903,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$4.89",
-      "market_cap": "$486,471,827,000"
+      "market_cap": "$477,276,897,000"
     },
     {
       "symbol": "DLTH",
@@ -2153,7 +1913,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.32)",
-      "market_cap": "$147,839,456"
+      "market_cap": "$155,060,400"
     },
     {
       "symbol": "FEIM",
@@ -2163,7 +1923,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$659,825,470"
+      "market_cap": "$690,827,010"
     },
     {
       "symbol": "FIZZ",
@@ -2173,7 +1933,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$3,511,510,020"
+      "market_cap": "$3,508,701,440"
     },
     {
       "symbol": "FWDI",
@@ -2183,7 +1943,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "$0.02",
-      "market_cap": "$289,924,224"
+      "market_cap": "$307,026,496"
     },
     {
       "symbol": "HOFT",
@@ -2193,7 +1953,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.15",
-      "market_cap": "$151,615,360"
+      "market_cap": "$146,696,944"
     },
     {
       "symbol": "IMPP",
@@ -2203,7 +1963,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$180,854,624"
+      "market_cap": "$179,950,352"
     },
     {
       "symbol": "KMTS",
@@ -2213,7 +1973,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.61)",
-      "market_cap": "$1,621,272,060"
+      "market_cap": "$1,671,899,650"
     },
     {
       "symbol": "LAKE",
@@ -2223,7 +1983,17 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.09",
-      "market_cap": "$84,019,184"
+      "market_cap": "$94,347,784"
+    },
+    {
+      "symbol": "LEE",
+      "name": "Lee Enterprises, Incorporated",
+      "date": "2026-12-10",
+      "time": "2026-12-10T12:00:00.000Z",
+      "timing": "pre_market",
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": "",
+      "market_cap": "$151,585,904"
     },
     {
       "symbol": "LIVE",
@@ -2233,7 +2003,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$21,501,592"
+      "market_cap": "$21,747,324"
     },
     {
       "symbol": "LOVE",
@@ -2243,7 +2013,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.69)",
-      "market_cap": "$204,956,976"
+      "market_cap": "$184,764,176"
     },
     {
       "symbol": "MAYS",
@@ -2253,7 +2023,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$80,631,200"
+      "market_cap": "$77,043,112"
     },
     {
       "symbol": "MITK",
@@ -2263,7 +2033,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "$0.11",
-      "market_cap": "$819,873,540"
+      "market_cap": "$845,593,280"
     },
     {
       "symbol": "NX",
@@ -2272,8 +2042,8 @@
       "time": "2026-12-10T12:00:00.000Z",
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
-      "eps_forecast": "$0.79",
-      "market_cap": "$907,817,150"
+      "eps_forecast": "$0.71",
+      "market_cap": "$850,076,160"
     },
     {
       "symbol": "PL",
@@ -2283,7 +2053,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.08)",
-      "market_cap": "$4,075,097,600"
+      "market_cap": "$4,388,006,900"
     },
     {
       "symbol": "RENT",
@@ -2293,7 +2063,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$73,718,976"
+      "market_cap": "$65,169,096"
     },
     {
       "symbol": "RFL",
@@ -2303,7 +2073,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$42,471,684"
+      "market_cap": "$41,235,100"
     },
     {
       "symbol": "RH",
@@ -2313,7 +2083,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.67",
-      "market_cap": "$2,103,473,920"
+      "market_cap": "$2,000,666,880"
     },
     {
       "symbol": "SFIX",
@@ -2333,7 +2103,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.01)",
-      "market_cap": "$871,356,540"
+      "market_cap": "$958,115,010"
     },
     {
       "symbol": "VRA",
@@ -2343,7 +2113,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.20)",
-      "market_cap": "$168,976,224"
+      "market_cap": "$159,222,080"
     },
     {
       "symbol": "VZLA",
@@ -2353,7 +2123,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$1,107,064,830"
+      "market_cap": "$1,121,834,500"
     },
     {
       "symbol": "AXR",
@@ -2363,7 +2133,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$106,869,720"
+      "market_cap": "$106,496,976"
     },
     {
       "symbol": "EDSA",
@@ -2373,7 +2143,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "($0.57)",
-      "market_cap": "$31,598,712"
+      "market_cap": "$31,868,786"
     },
     {
       "symbol": "JOUT",
@@ -2383,7 +2153,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "($0.74)",
-      "market_cap": "$494,535,616"
+      "market_cap": "$474,100,256"
     },
     {
       "symbol": "MSB",
@@ -2393,7 +2163,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$189,584,144"
+      "market_cap": "$185,516,944"
     },
     {
       "symbol": "PFX",
@@ -2413,7 +2183,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.02",
-      "market_cap": "$42,532,440"
+      "market_cap": "$40,204,024"
     },
     {
       "symbol": "ABVX",
@@ -2423,7 +2193,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "($1.27)",
-      "market_cap": "$7,201,928,200"
+      "market_cap": "$7,393,886,700"
     },
     {
       "symbol": "COE",
@@ -2433,7 +2203,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$69,084,120"
+      "market_cap": "$69,684,856"
     },
     {
       "symbol": "ORCL",
@@ -2443,7 +2213,17 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$1.56",
-      "market_cap": "$323,932,848,000"
+      "market_cap": "$330,282,697,000"
+    },
+    {
+      "symbol": "PLAY",
+      "name": "Dave & Buster's Entertainment, Inc.",
+      "date": "2026-12-14",
+      "time": "2026-12-14T12:00:00.000Z",
+      "timing": "after_hours",
+      "fiscal_quarter_ending": "Oct/2026",
+      "eps_forecast": "($1.46)",
+      "market_cap": "$213,163,536"
     },
     {
       "symbol": "SGU",
@@ -2453,7 +2233,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$431,631,552"
+      "market_cap": "$422,936,576"
     },
     {
       "symbol": "VIRC",
@@ -2463,7 +2243,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$93,873,520"
+      "market_cap": "$92,218,320"
     },
     {
       "symbol": "CSPI",
@@ -2473,7 +2253,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$80,544,352"
+      "market_cap": "$83,770,160"
     },
     {
       "symbol": "GNSS",
@@ -2483,7 +2263,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "$0",
-      "market_cap": "$61,937,132"
+      "market_cap": "$65,580,492"
     },
     {
       "symbol": "LEN",
@@ -2493,7 +2273,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$1.44",
-      "market_cap": "$20,480,831,500"
+      "market_cap": "$19,093,872,600"
     },
     {
       "symbol": "LEN.B",
@@ -2503,7 +2283,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "",
-      "market_cap": "$20,480,831,500"
+      "market_cap": "$19,093,872,600"
     },
     {
       "symbol": "NDSN",
@@ -2513,7 +2293,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$3.46",
-      "market_cap": "$18,056,063,000"
+      "market_cap": "$18,658,730,000"
     },
     {
       "symbol": "NMTC",
@@ -2523,7 +2303,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$6,637,191"
+      "market_cap": "$9,105,763"
     },
     {
       "symbol": "OGI",
@@ -2533,7 +2313,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "$0.02",
-      "market_cap": "$87,998,544"
+      "market_cap": "$94,906,488"
     },
     {
       "symbol": "WOR",
@@ -2543,7 +2323,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.70",
-      "market_cap": "$2,910,756,350"
+      "market_cap": "$2,886,618,880"
     },
     {
       "symbol": "ABM",
@@ -2553,7 +2333,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$1.24",
-      "market_cap": "$3,241,387,010"
+      "market_cap": "$3,187,461,630"
     },
     {
       "symbol": "EPAC",
@@ -2563,7 +2343,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.34",
-      "market_cap": "$2,017,339,520"
+      "market_cap": "$2,013,235,070"
     },
     {
       "symbol": "JBL",
@@ -2573,7 +2353,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$3.64",
-      "market_cap": "$24,292,706,300"
+      "market_cap": "$26,623,019,000"
     },
     {
       "symbol": "JOB",
@@ -2583,7 +2363,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$21,498,030"
+      "market_cap": "$20,216,204"
     },
     {
       "symbol": "MLKN",
@@ -2593,7 +2373,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.45",
-      "market_cap": "$1,425,531,780"
+      "market_cap": "$1,329,900,030"
     },
     {
       "symbol": "OPXS",
@@ -2603,7 +2383,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "$0.25",
-      "market_cap": "$51,642,256"
+      "market_cap": "$56,444,568"
     },
     {
       "symbol": "TTC",
@@ -2613,17 +2393,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.97",
-      "market_cap": "$10,072,183,800"
-    },
-    {
-      "symbol": "VERU",
-      "name": "Veru Inc.",
-      "date": "2026-12-16",
-      "time": "2026-12-16T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Sep/2026",
-      "eps_forecast": "($0.34)",
-      "market_cap": "$35,805,672"
+      "market_cap": "$10,054,197,200"
     },
     {
       "symbol": "WS",
@@ -2633,7 +2403,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.99",
-      "market_cap": "$1,987,228,670"
+      "market_cap": "$2,035,372,930"
     },
     {
       "symbol": "YI",
@@ -2643,7 +2413,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$24,015,712"
+      "market_cap": "$23,487,894"
     },
     {
       "symbol": "ACN",
@@ -2653,7 +2423,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$3.91",
-      "market_cap": "$161,723,924,000"
+      "market_cap": "$152,241,439,000"
     },
     {
       "symbol": "AVO",
@@ -2663,7 +2433,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.33",
-      "market_cap": "$960,078,530"
+      "market_cap": "$963,585,660"
     },
     {
       "symbol": "BB",
@@ -2673,7 +2443,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.04",
-      "market_cap": "$5,281,315,800"
+      "market_cap": "$5,885,128,200"
     },
     {
       "symbol": "BLIN",
@@ -2683,7 +2453,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$6,375,539"
+      "market_cap": "$6,845,514"
     },
     {
       "symbol": "CTAS",
@@ -2693,17 +2463,17 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$1.36",
-      "market_cap": "$90,763,428,000"
+      "market_cap": "$89,004,384,000"
     },
     {
       "symbol": "FCEL",
       "name": "FuelCell Energy, Inc.",
       "date": "2026-12-17",
       "time": "2026-12-17T12:00:00.000Z",
-      "timing": "unspecified",
+      "timing": "pre_market",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.31)",
-      "market_cap": "$639,633,540"
+      "market_cap": "$828,725,250"
     },
     {
       "symbol": "FDS",
@@ -2713,7 +2483,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$5.03",
-      "market_cap": "$11,396,400,100"
+      "market_cap": "$11,384,409,100"
     },
     {
       "symbol": "GIS",
@@ -2723,7 +2493,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.96",
-      "market_cap": "$19,168,534,500"
+      "market_cap": "$17,965,488,100"
     },
     {
       "symbol": "HEI",
@@ -2733,7 +2503,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$1.62",
-      "market_cap": "$47,921,418,000"
+      "market_cap": "$48,164,594,000"
     },
     {
       "symbol": "HEI.A",
@@ -2743,7 +2513,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$47,921,418,000"
+      "market_cap": "$48,164,594,000"
     },
     {
       "symbol": "IA",
@@ -2753,7 +2523,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "$0.27",
-      "market_cap": "$346,885,984"
+      "market_cap": "$360,131,360"
     },
     {
       "symbol": "KBH",
@@ -2763,7 +2533,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$1.21",
-      "market_cap": "$3,055,758,080"
+      "market_cap": "$2,903,851,260"
     },
     {
       "symbol": "KEP",
@@ -2773,7 +2543,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "$1.17",
-      "market_cap": "$12,454,103,000"
+      "market_cap": "$12,864,960,500"
     },
     {
       "symbol": "KMX",
@@ -2783,7 +2553,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.43",
-      "market_cap": "$7,442,061,300"
+      "market_cap": "$7,152,498,200"
     },
     {
       "symbol": "LFS",
@@ -2793,7 +2563,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$47,012,368"
+      "market_cap": "$48,340,400"
     },
     {
       "symbol": "MU",
@@ -2803,7 +2573,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$37.95",
-      "market_cap": "$732,831,940,000"
+      "market_cap": "$828,696,490,000"
     },
     {
       "symbol": "NKE",
@@ -2813,7 +2583,7 @@
       "timing": "after_hours",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.34",
-      "market_cap": "$55,431,725,000"
+      "market_cap": "$52,520,522,000"
     },
     {
       "symbol": "OCC",
@@ -2823,7 +2593,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.22",
-      "market_cap": "$71,443,552"
+      "market_cap": "$82,672,928"
     },
     {
       "symbol": "PMCB",
@@ -2833,7 +2603,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$2,366,244"
+      "market_cap": "$2,830,435"
     },
     {
       "symbol": "SCHL",
@@ -2843,7 +2613,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$3.52",
-      "market_cap": "$711,156,800"
+      "market_cap": "$693,483,780"
     },
     {
       "symbol": "SDA",
@@ -2853,7 +2623,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$21,763,472"
+      "market_cap": "$26,411,980"
     },
     {
       "symbol": "UXIN",
@@ -2863,7 +2633,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$157,923,824"
+      "market_cap": "$159,903,648"
     },
     {
       "symbol": "BDL",
@@ -2873,7 +2643,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$87,272,768"
+      "market_cap": "$86,612,952"
     },
     {
       "symbol": "BRN",
@@ -2883,7 +2653,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$11,258,762"
+      "market_cap": "$11,346,811"
     },
     {
       "symbol": "CAG",
@@ -2893,7 +2663,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.34",
-      "market_cap": "$7,409,426,900"
+      "market_cap": "$6,865,177,600"
     },
     {
       "symbol": "CCL",
@@ -2903,7 +2673,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.22",
-      "market_cap": "$37,850,776,000"
+      "market_cap": "$40,176,951,000"
     },
     {
       "symbol": "DRI",
@@ -2923,7 +2693,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.87",
-      "market_cap": "$7,219,695,600"
+      "market_cap": "$7,033,691,600"
     },
     {
       "symbol": "OTLK",
@@ -2933,7 +2703,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "($0.08)",
-      "market_cap": "$114,006,488"
+      "market_cap": "$119,167,576"
     },
     {
       "symbol": "PAYX",
@@ -2943,7 +2713,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$1.29",
-      "market_cap": "$42,051,973,000"
+      "market_cap": "$40,692,130,000"
     },
     {
       "symbol": "SGRX",
@@ -2953,7 +2723,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$1,187,732"
+      "market_cap": "$1,260,028"
     },
     {
       "symbol": "WGO",
@@ -2963,7 +2733,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.30",
-      "market_cap": "$935,729,980"
+      "market_cap": "$901,843,200"
     },
     {
       "symbol": "YCBD",
@@ -2973,7 +2743,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$4,993,734"
+      "market_cap": "$5,064,938"
     },
     {
       "symbol": "ARKR",
@@ -2983,7 +2753,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$16,858,784"
+      "market_cap": "$15,686,783"
     },
     {
       "symbol": "CSBR",
@@ -2993,7 +2763,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$62,633,560"
+      "market_cap": "$63,329,488"
     },
     {
       "symbol": "HSCS",
@@ -3003,7 +2773,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.74)",
-      "market_cap": "$10,713,501"
+      "market_cap": "$11,138,640"
     },
     {
       "symbol": "HYFT",
@@ -3013,7 +2783,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.05)",
-      "market_cap": "$34,653,276"
+      "market_cap": "$36,147,112"
     },
     {
       "symbol": "IHT",
@@ -3023,7 +2793,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$11,673,552"
+      "market_cap": "$11,336,815"
     },
     {
       "symbol": "INHD",
@@ -3033,7 +2803,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$5,401,971"
+      "market_cap": "$8,879,102"
     },
     {
       "symbol": "NCPL",
@@ -3043,7 +2813,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$16,277,409"
+      "market_cap": "$10,022,678"
     },
     {
       "symbol": "OPTT",
@@ -3053,7 +2823,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$1,842,969"
+      "market_cap": "$1,122,231"
     },
     {
       "symbol": "VALU",
@@ -3063,7 +2833,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$363,181,024"
+      "market_cap": "$387,949,760"
     },
     {
       "symbol": "CTOR",
@@ -3073,7 +2843,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$47,531,992"
+      "market_cap": "$46,955,508"
     },
     {
       "symbol": "CTXR",
@@ -3083,7 +2853,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "($0.41)",
-      "market_cap": "$15,485,995"
+      "market_cap": "$15,263,629"
     },
     {
       "symbol": "DRUG",
@@ -3093,7 +2863,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "($1.07)",
-      "market_cap": "$232,478,112"
+      "market_cap": "$309,414,368"
     },
     {
       "symbol": "GTIM",
@@ -3103,7 +2873,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$13,461,317"
+      "market_cap": "$14,569,896"
     },
     {
       "symbol": "LMNR",
@@ -3113,7 +2883,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.08",
-      "market_cap": "$193,831,152"
+      "market_cap": "$199,814,720"
     },
     {
       "symbol": "TRIB",
@@ -3123,7 +2893,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$4,472,226"
+      "market_cap": "$4,033,135"
     },
     {
       "symbol": "YYAI",
@@ -3133,7 +2903,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$3,207,342"
+      "market_cap": "$2,657,970"
     },
     {
       "symbol": "EBF",
@@ -3143,7 +2913,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "",
-      "market_cap": "$512,938,336"
+      "market_cap": "$487,873,728"
     },
     {
       "symbol": "ENGN",
@@ -3153,7 +2923,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.48)",
-      "market_cap": "$131,351,976"
+      "market_cap": "$134,702,800"
     },
     {
       "symbol": "MSS",
@@ -3163,7 +2933,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.20",
-      "market_cap": "$2,371,050"
+      "market_cap": "$2,431,171"
     },
     {
       "symbol": "MWYN",
@@ -3173,7 +2943,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$36,534,152"
+      "market_cap": "$37,743,896"
     },
     {
       "symbol": "SIF",
@@ -3183,7 +2953,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$92,248,384"
+      "market_cap": "$97,689,480"
     },
     {
       "symbol": "DOGZ",
@@ -3193,7 +2963,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$6,202,472"
+      "market_cap": "$10,730,981"
     },
     {
       "symbol": "NRT",
@@ -3203,7 +2973,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$59,003,588"
+      "market_cap": "$59,095,496"
     },
     {
       "symbol": "RCON",
@@ -3213,7 +2983,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$22,195,938"
+      "market_cap": "$19,310,466"
     },
     {
       "symbol": "TAYD",
@@ -3223,7 +2993,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.88",
-      "market_cap": "$178,999,120"
+      "market_cap": "$186,234,016"
     },
     {
       "symbol": "AURE",
@@ -3233,7 +3003,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$28,605,196"
+      "market_cap": "$27,274,076"
     },
     {
       "symbol": "CETX",
@@ -3243,7 +3013,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$1,942,760"
+      "market_cap": "$2,658,986"
     },
     {
       "symbol": "CVM",
@@ -3253,7 +3023,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$24,272,802"
+      "market_cap": "$22,513,904"
     },
     {
       "symbol": "DFSC",
@@ -3263,7 +3033,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$1,877,684"
+      "market_cap": "$1,984,702"
     },
     {
       "symbol": "DJCO",
@@ -3273,7 +3043,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$748,214,140"
+      "market_cap": "$685,682,690"
     },
     {
       "symbol": "EZGO",
@@ -3283,7 +3053,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$2,511,459"
+      "market_cap": "$2,193,105"
     },
     {
       "symbol": "IH",
@@ -3293,7 +3063,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$45,572,228"
+      "market_cap": "$45,735,788"
     },
     {
       "symbol": "AIR",
@@ -3303,7 +3073,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$1.39",
-      "market_cap": "$4,338,161,200"
+      "market_cap": "$4,528,280,100"
     },
     {
       "symbol": "ANGO",
@@ -3313,7 +3083,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "($0.11)",
-      "market_cap": "$466,383,840"
+      "market_cap": "$466,804,384"
     },
     {
       "symbol": "PENG",
@@ -3323,7 +3093,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.88",
-      "market_cap": "$2,385,264,900"
+      "market_cap": "$2,725,324,290"
     },
     {
       "symbol": "ACI",
@@ -3333,7 +3103,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.61",
-      "market_cap": "$6,069,223,400"
+      "market_cap": "$5,683,427,800"
     },
     {
       "symbol": "APLD",
@@ -3343,7 +3113,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "($0.44)",
-      "market_cap": "$3,928,008,960"
+      "market_cap": "$4,623,499,300"
     },
     {
       "symbol": "APOG",
@@ -3353,7 +3123,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.81",
-      "market_cap": "$1,008,421,630"
+      "market_cap": "$994,003,650"
     },
     {
       "symbol": "AZZ",
@@ -3363,7 +3133,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$1.82",
-      "market_cap": "$3,825,627,390"
+      "market_cap": "$3,928,561,660"
     },
     {
       "symbol": "CALM",
@@ -3373,7 +3143,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "",
-      "market_cap": "$3,240,782,340"
+      "market_cap": "$3,010,966,020"
     },
     {
       "symbol": "FC",
@@ -3383,7 +3153,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.14",
-      "market_cap": "$148,608,032"
+      "market_cap": "$145,547,456"
     },
     {
       "symbol": "JEF",
@@ -3393,7 +3163,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.79",
-      "market_cap": "$9,349,851,100"
+      "market_cap": "$9,772,442,600"
     },
     {
       "symbol": "KRUS",
@@ -3403,7 +3173,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "($0.25)",
-      "market_cap": "$313,930,464"
+      "market_cap": "$302,262,880"
     },
     {
       "symbol": "MSM",
@@ -3413,7 +3183,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$1.28",
-      "market_cap": "$6,132,677,600"
+      "market_cap": "$6,623,671,800"
     },
     {
       "symbol": "PCYO",
@@ -3423,17 +3193,17 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "",
-      "market_cap": "$247,329,856"
+      "market_cap": "$250,466,720"
     },
     {
       "symbol": "PSMT",
       "name": "PriceSmart, Inc.",
       "date": "2027-01-06",
       "time": "2027-01-06T12:00:00.000Z",
-      "timing": "unspecified",
+      "timing": "after_hours",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "",
-      "market_cap": "$5,422,336,500"
+      "market_cap": "$5,324,603,400"
     },
     {
       "symbol": "RELL",
@@ -3443,7 +3213,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.15",
-      "market_cap": "$229,399,376"
+      "market_cap": "$254,541,072"
     },
     {
       "symbol": "RGC",
@@ -3453,7 +3223,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$2,469,504,260"
+      "market_cap": "$2,623,228,420"
     },
     {
       "symbol": "RGP",
@@ -3463,7 +3233,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "($0.23)",
-      "market_cap": "$95,775,592"
+      "market_cap": "$90,570,400"
     },
     {
       "symbol": "SAR",
@@ -3473,7 +3243,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.50",
-      "market_cap": "$174,423,536"
+      "market_cap": "$172,711,984"
     },
     {
       "symbol": "STZ",
@@ -3483,7 +3253,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$2.74",
-      "market_cap": "$23,853,602,800"
+      "market_cap": "$24,296,902,700"
     },
     {
       "symbol": "UNF",
@@ -3493,7 +3263,17 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$2.28",
-      "market_cap": "$4,191,261,440"
+      "market_cap": "$4,142,063,100"
+    },
+    {
+      "symbol": "AYI",
+      "name": "Acuity Inc.",
+      "date": "2027-01-07",
+      "time": "2027-01-07T12:00:00.000Z",
+      "timing": "pre_market",
+      "fiscal_quarter_ending": "Nov/2026",
+      "eps_forecast": "$4.79",
+      "market_cap": "$9,352,604,700"
     },
     {
       "symbol": "GMM",
@@ -3503,7 +3283,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$95,577,920"
+      "market_cap": "$77,963,856"
     },
     {
       "symbol": "HURC",
@@ -3513,7 +3293,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$122,078,672"
+      "market_cap": "$125,187,304"
     },
     {
       "symbol": "ALP",
@@ -3523,7 +3303,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "($3.50)",
-      "market_cap": "$3,859,122"
+      "market_cap": "$4,362,822"
     },
     {
       "symbol": "ANIX",
@@ -3533,7 +3313,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "($0.08)",
-      "market_cap": "$92,297,896"
+      "market_cap": "$87,604,784"
     },
     {
       "symbol": "MOBX",
@@ -3543,7 +3323,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$4,307,053"
+      "market_cap": "$5,303,587"
     },
     {
       "symbol": "SIFY",
@@ -3553,7 +3333,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0",
-      "market_cap": "$867,042,370"
+      "market_cap": "$895,291,840"
     },
     {
       "symbol": "BBCP",
@@ -3563,7 +3343,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.12",
-      "market_cap": "$478,737,504"
+      "market_cap": "$494,863,392"
     },
     {
       "symbol": "BMNR",
@@ -3573,7 +3353,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "($3.92)",
-      "market_cap": "$8,695,140,400"
+      "market_cap": "$8,901,868,500"
     },
     {
       "symbol": "BNY",
@@ -3583,7 +3363,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$2.37",
-      "market_cap": "$100,705,985,000"
+      "market_cap": "$101,567,300,000"
     },
     {
       "symbol": "CNXC",
@@ -3593,7 +3373,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$2.57",
-      "market_cap": "$2,161,299,460"
+      "market_cap": "$2,020,145,790"
     },
     {
       "symbol": "DAL",
@@ -3603,7 +3383,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.42",
-      "market_cap": "$55,804,129,000"
+      "market_cap": "$54,758,048,000"
     },
     {
       "symbol": "EDUC",
@@ -3613,17 +3393,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "",
-      "market_cap": "$7,075,720"
-    },
-    {
-      "symbol": "JPM",
-      "name": "J P Morgan Chase & Co",
-      "date": "2027-01-12",
-      "time": "2027-01-12T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Dec/2026",
-      "eps_forecast": "$5.94",
-      "market_cap": "$857,655,670,000"
+      "market_cap": "$6,743,247"
     },
     {
       "symbol": "LEXX",
@@ -3633,7 +3403,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "",
-      "market_cap": "$9,100,201"
+      "market_cap": "$9,690,029"
     },
     {
       "symbol": "PKE",
@@ -3643,7 +3413,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "",
-      "market_cap": "$527,207,456"
+      "market_cap": "$544,171,520"
     },
     {
       "symbol": "RMCF",
@@ -3653,7 +3423,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "",
-      "market_cap": "$5,088,655"
+      "market_cap": "$5,674,330"
     },
     {
       "symbol": "SOTK",
@@ -3663,7 +3433,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.01",
-      "market_cap": "$69,150,120"
+      "market_cap": "$73,245,568"
     },
     {
       "symbol": "UNTY",
@@ -3673,7 +3443,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.55",
-      "market_cap": "$575,757,180"
+      "market_cap": "$569,009,660"
     },
     {
       "symbol": "VMAR",
@@ -3683,7 +3453,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "",
-      "market_cap": "$3,398,386"
+      "market_cap": "$3,548,947"
     },
     {
       "symbol": "BFLR",
@@ -3693,7 +3463,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "",
-      "market_cap": "$1,457,314"
+      "market_cap": "$1,447,533"
     },
     {
       "symbol": "BMRA",
@@ -3703,7 +3473,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "",
-      "market_cap": "$4,939,595"
+      "market_cap": "$5,610,741"
     },
     {
       "symbol": "C",
@@ -3713,7 +3483,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$2.39",
-      "market_cap": "$191,324,570,000"
+      "market_cap": "$197,117,772,000"
     },
     {
       "symbol": "FUL",
@@ -3723,7 +3493,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$1.38",
-      "market_cap": "$2,703,298,300"
+      "market_cap": "$2,693,070,850"
     },
     {
       "symbol": "HOMB",
@@ -3733,7 +3503,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.65",
-      "market_cap": "$5,738,401,300"
+      "market_cap": "$5,639,018,000"
     },
     {
       "symbol": "HOVR",
@@ -3743,7 +3513,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "($0.09)",
-      "market_cap": "$75,850,056"
+      "market_cap": "$94,644,760"
     },
     {
       "symbol": "INFY",
@@ -3753,7 +3523,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.20",
-      "market_cap": "$53,016,625,000"
+      "market_cap": "$52,286,480,000"
     },
     {
       "symbol": "JCTC",
@@ -3763,7 +3533,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "",
-      "market_cap": "$9,856,316"
+      "market_cap": "$9,504,305"
     },
     {
       "symbol": "LEDS",
@@ -3773,7 +3543,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "",
-      "market_cap": "$16,298,604"
+      "market_cap": "$16,329,631"
     },
     {
       "symbol": "LOOP",
@@ -3783,7 +3553,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "($0.05)",
-      "market_cap": "$6,228,484"
+      "market_cap": "$16,634,821"
     },
     {
       "symbol": "NTRP",
@@ -3792,8 +3562,8 @@
       "time": "2027-01-13T12:00:00.000Z",
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
-      "eps_forecast": "($0.22)",
-      "market_cap": "$11,119,350"
+      "eps_forecast": "($0.19)",
+      "market_cap": "$13,097,714"
     },
     {
       "symbol": "PLG",
@@ -3803,7 +3573,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "",
-      "market_cap": "$111,236,760"
+      "market_cap": "$116,602,864"
     },
     {
       "symbol": "RFIL",
@@ -3813,7 +3583,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "$0.18",
-      "market_cap": "$76,585,192"
+      "market_cap": "$82,659,936"
     },
     {
       "symbol": "UCB",
@@ -3823,7 +3593,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.82",
-      "market_cap": "$4,317,324,300"
+      "market_cap": "$4,221,649,150"
     },
     {
       "symbol": "WFC",
@@ -3833,7 +3603,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.88",
-      "market_cap": "$246,992,241,000"
+      "market_cap": "$244,620,788,000"
     },
     {
       "symbol": "XHG",
@@ -3843,7 +3613,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$173,716,512"
+      "market_cap": "$170,623,632"
     },
     {
       "symbol": "AXIL",
@@ -3853,17 +3623,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "",
-      "market_cap": "$26,540,228"
-    },
-    {
-      "symbol": "AYI",
-      "name": "Acuity Inc.",
-      "date": "2027-01-14",
-      "time": "2027-01-14T12:00:00.000Z",
-      "timing": "unspecified",
-      "fiscal_quarter_ending": "Nov/2026",
-      "eps_forecast": "$4.79",
-      "market_cap": "$9,518,305,300"
+      "market_cap": "$28,109,446"
     },
     {
       "symbol": "CMC",
@@ -3872,8 +3632,8 @@
       "time": "2027-01-14T12:00:00.000Z",
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
-      "eps_forecast": "$1.66",
-      "market_cap": "$6,503,393,800"
+      "eps_forecast": "$1.68",
+      "market_cap": "$6,617,700,400"
     },
     {
       "symbol": "GBX",
@@ -3883,7 +3643,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.38",
-      "market_cap": "$1,180,736,640"
+      "market_cap": "$1,183,836,540"
     },
     {
       "symbol": "HELE",
@@ -3893,7 +3653,17 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$1.82",
-      "market_cap": "$882,060,860"
+      "market_cap": "$866,389,120"
+    },
+    {
+      "symbol": "JPM",
+      "name": "J P Morgan Chase & Co",
+      "date": "2027-01-14",
+      "time": "2027-01-14T12:00:00.000Z",
+      "timing": "pre_market",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$5.94",
+      "market_cap": "$860,709,580,000"
     },
     {
       "symbol": "LNN",
@@ -3903,7 +3673,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$1.04",
-      "market_cap": "$1,027,532,540"
+      "market_cap": "$1,026,208,000"
     },
     {
       "symbol": "NEOG",
@@ -3913,7 +3683,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.05",
-      "market_cap": "$2,263,833,600"
+      "market_cap": "$2,255,101,440"
     },
     {
       "symbol": "NTIC",
@@ -3923,7 +3693,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.06",
-      "market_cap": "$68,967,136"
+      "market_cap": "$70,026,680"
     },
     {
       "symbol": "RPM",
@@ -3933,7 +3703,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$1.26",
-      "market_cap": "$13,731,552,300"
+      "market_cap": "$13,527,498,800"
     },
     {
       "symbol": "RYDE",
@@ -3943,7 +3713,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$52,806,308"
+      "market_cap": "$43,434,540"
     },
     {
       "symbol": "SMPL",
@@ -3953,7 +3723,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.25",
-      "market_cap": "$1,092,723,580"
+      "market_cap": "$1,097,066,620"
     },
     {
       "symbol": "SNX",
@@ -3963,7 +3733,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$5.64",
-      "market_cap": "$17,987,434,500"
+      "market_cap": "$18,887,325,700"
     },
     {
       "symbol": "TLRY",
@@ -3973,7 +3743,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "($0.15)",
-      "market_cap": "$281,657,824"
+      "market_cap": "$298,184,160"
     },
     {
       "symbol": "WDFC",
@@ -3983,7 +3753,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$1.33",
-      "market_cap": "$3,067,950,080"
+      "market_cap": "$2,980,497,150"
     },
     {
       "symbol": "BAC",
@@ -3993,7 +3763,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.13",
-      "market_cap": "$338,593,251,000"
+      "market_cap": "$336,040,165,000"
     },
     {
       "symbol": "BOKF",
@@ -4002,8 +3772,8 @@
       "time": "2027-01-15T12:00:00.000Z",
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
-      "eps_forecast": "$2.56",
-      "market_cap": "$7,597,884,400"
+      "eps_forecast": "$2.60",
+      "market_cap": "$7,384,013,800"
     },
     {
       "symbol": "BVC",
@@ -4013,7 +3783,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$85,499,968"
+      "market_cap": "$88,239,640"
     },
     {
       "symbol": "CLPS",
@@ -4023,7 +3793,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$23,894,696"
+      "market_cap": "$25,381,770"
     },
     {
       "symbol": "HDB",
@@ -4033,7 +3803,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.41",
-      "market_cap": "$146,390,925,000"
+      "market_cap": "$144,954,212,000"
     },
     {
       "symbol": "HIFS",
@@ -4043,7 +3813,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "",
-      "market_cap": "$625,494,660"
+      "market_cap": "$612,137,860"
     },
     {
       "symbol": "IBN",
@@ -4053,7 +3823,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.43",
-      "market_cap": "$129,920,246,000"
+      "market_cap": "$130,135,048,000"
     },
     {
       "symbol": "MTB",
@@ -4063,7 +3833,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$5",
-      "market_cap": "$31,106,625,500"
+      "market_cap": "$30,093,977,600"
     },
     {
       "symbol": "PBAM",
@@ -4073,7 +3843,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$2.08",
-      "market_cap": "$458,407,520"
+      "market_cap": "$457,777,216"
     },
     {
       "symbol": "PNC",
@@ -4083,7 +3853,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$5.09",
-      "market_cap": "$88,362,459,000"
+      "market_cap": "$86,565,061,000"
     },
     {
       "symbol": "RF",
@@ -4093,7 +3863,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.70",
-      "market_cap": "$23,852,609,500"
+      "market_cap": "$22,969,808,900"
     },
     {
       "symbol": "STT",
@@ -4103,7 +3873,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$3.66",
-      "market_cap": "$44,808,532,000"
+      "market_cap": "$45,107,818,000"
     },
     {
       "symbol": "SUGP",
@@ -4113,7 +3883,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$1,225,191"
+      "market_cap": "$1,216,919"
     },
     {
       "symbol": "USB",
@@ -4123,7 +3893,7 @@
       "timing": "pre_market",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.43",
-      "market_cap": "$92,386,198,000"
+      "market_cap": "$90,656,588,000"
     },
     {
       "symbol": "WIT",
@@ -4133,7 +3903,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.04",
-      "market_cap": "$21,886,844,900"
+      "market_cap": "$21,688,774,700"
     },
     {
       "symbol": "DIT",
@@ -4143,7 +3913,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "",
-      "market_cap": "$56,175,640"
+      "market_cap": "$57,673,656"
     },
     {
       "symbol": "ZNB",
@@ -4153,7 +3923,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$1,611,876"
+      "market_cap": "$1,424,494"
     },
     {
       "symbol": "ASRV",
@@ -4163,7 +3933,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "",
-      "market_cap": "$77,810,840"
+      "market_cap": "$76,451,704"
     },
     {
       "symbol": "CMND",
@@ -4173,7 +3943,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$1,319,250"
+      "market_cap": "$1,476,546"
     },
     {
       "symbol": "COSO",
@@ -4183,7 +3953,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.61",
-      "market_cap": "$325,689,472"
+      "market_cap": "$320,786,624"
     },
     {
       "symbol": "DHI",
@@ -4193,7 +3963,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.37",
-      "market_cap": "$41,958,990,000"
+      "market_cap": "$39,646,962,000"
     },
     {
       "symbol": "FAST",
@@ -4203,7 +3973,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.31",
-      "market_cap": "$61,277,372,000"
+      "market_cap": "$61,369,156,000"
     },
     {
       "symbol": "FITB",
@@ -4213,7 +3983,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.20",
-      "market_cap": "$47,052,837,000"
+      "market_cap": "$45,778,694,000"
     },
     {
       "symbol": "FNB",
@@ -4223,7 +3993,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.47",
-      "market_cap": "$6,104,634,400"
+      "market_cap": "$5,967,806,000"
     },
     {
       "symbol": "FOR",
@@ -4233,7 +4003,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "",
-      "market_cap": "$1,198,137,600"
+      "market_cap": "$1,140,426,750"
     },
     {
       "symbol": "FVCB",
@@ -4243,7 +4013,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.37",
-      "market_cap": "$285,120,768"
+      "market_cap": "$280,972,928"
     },
     {
       "symbol": "HWC",
@@ -4253,7 +4023,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.70",
-      "market_cap": "$4,821,091,300"
+      "market_cap": "$4,772,594,200"
     },
     {
       "symbol": "IBKR",
@@ -4263,7 +4033,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.72",
-      "market_cap": "$35,446,309,000"
+      "market_cap": "$34,435,887,000"
     },
     {
       "symbol": "KARO",
@@ -4273,7 +4043,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.61",
-      "market_cap": "$1,903,336,190"
+      "market_cap": "$1,887,580,670"
     },
     {
       "symbol": "KEY",
@@ -4283,7 +4053,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.50",
-      "market_cap": "$21,647,585,300"
+      "market_cap": "$21,045,676,000"
     },
     {
       "symbol": "MBWM",
@@ -4293,7 +4063,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.39",
-      "market_cap": "$1,028,487,300"
+      "market_cap": "$1,017,076,930"
     },
     {
       "symbol": "MCB",
@@ -4303,7 +4073,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "",
-      "market_cap": "$1,146,640,130"
+      "market_cap": "$1,120,885,380"
     },
     {
       "symbol": "MMM",
@@ -4313,7 +4083,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$2.05",
-      "market_cap": "$98,814,198,000"
+      "market_cap": "$98,597,167,000"
     },
     {
       "symbol": "NFLX",
@@ -4323,7 +4093,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.67",
-      "market_cap": "$250,198,442,000"
+      "market_cap": "$250,567,999,000"
     },
     {
       "symbol": "NIC",
@@ -4333,7 +4103,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$3.25",
-      "market_cap": "$3,537,257,730"
+      "market_cap": "$3,457,635,580"
     },
     {
       "symbol": "NPB",
@@ -4343,7 +4113,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.41",
-      "market_cap": "$514,923,616"
+      "market_cap": "$491,062,144"
     },
     {
       "symbol": "OZK",
@@ -4353,7 +4123,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.50",
-      "market_cap": "$5,585,530,900"
+      "market_cap": "$5,343,419,400"
     },
     {
       "symbol": "PEBO",
@@ -4363,7 +4133,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.94",
-      "market_cap": "$1,352,081,280"
+      "market_cap": "$1,321,515,650"
     },
     {
       "symbol": "PRGS",
@@ -4373,7 +4143,17 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "$0.92",
-      "market_cap": "$1,775,574,910"
+      "market_cap": "$1,481,280,770"
+    },
+    {
+      "symbol": "PTIV",
+      "name": "Pineapple Financial Inc.",
+      "date": "2027-01-19",
+      "time": "2027-01-19T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Nov/2026",
+      "eps_forecast": "",
+      "market_cap": "$12,906,000"
     },
     {
       "symbol": "RR",
@@ -4383,7 +4163,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Sep/2026",
       "eps_forecast": "",
-      "market_cap": "$146,496,352"
+      "market_cap": "$162,073,392"
     },
     {
       "symbol": "SFBS",
@@ -4393,7 +4173,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.83",
-      "market_cap": "$4,301,413,900"
+      "market_cap": "$4,188,794,370"
     },
     {
       "symbol": "SFNC",
@@ -4403,7 +4183,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.56",
-      "market_cap": "$3,143,807,230"
+      "market_cap": "$3,067,375,100"
     },
     {
       "symbol": "SMBK",
@@ -4413,7 +4193,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.99",
-      "market_cap": "$793,096,830"
+      "market_cap": "$775,316,740"
     },
     {
       "symbol": "SPCX",
@@ -4423,7 +4203,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.31",
-      "market_cap": "$1,814,294,300,000"
+      "market_cap": "$1,867,396,280,000"
     },
     {
       "symbol": "TPET",
@@ -4433,7 +4213,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$9,103,881"
+      "market_cap": "$9,263,598"
     },
     {
       "symbol": "UAL",
@@ -4443,7 +4223,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.22",
-      "market_cap": "$35,117,834,000"
+      "market_cap": "$34,822,181,000"
     },
     {
       "symbol": "WTFC",
@@ -4453,7 +4233,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$3.42",
-      "market_cap": "$10,087,557,100"
+      "market_cap": "$9,964,060,700"
     },
     {
       "symbol": "ZION",
@@ -4463,7 +4243,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.70",
-      "market_cap": "$9,133,045,800"
+      "market_cap": "$8,953,312,300"
     },
     {
       "symbol": "ALLY",
@@ -4473,7 +4253,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.37",
-      "market_cap": "$11,625,685,000"
+      "market_cap": "$11,304,666,100"
     },
     {
       "symbol": "BANC",
@@ -4483,7 +4263,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.48",
-      "market_cap": "$2,654,024,450"
+      "market_cap": "$2,578,195,200"
     },
     {
       "symbol": "BANR",
@@ -4493,7 +4273,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.57",
-      "market_cap": "$2,556,410,620"
+      "market_cap": "$2,511,951,360"
     },
     {
       "symbol": "BKU",
@@ -4503,7 +4283,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.04",
-      "market_cap": "$2,937,547,260"
+      "market_cap": "$2,879,309,310"
     },
     {
       "symbol": "CACI",
@@ -4513,7 +4293,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$7.15",
-      "market_cap": "$14,022,775,800"
+      "market_cap": "$14,004,117,500"
     },
     {
       "symbol": "CFG",
@@ -4523,7 +4303,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.48",
-      "market_cap": "$26,216,456,200"
+      "market_cap": "$25,721,806,800"
     },
     {
       "symbol": "CHCO",
@@ -4533,7 +4313,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$2.40",
-      "market_cap": "$1,970,372,480"
+      "market_cap": "$1,934,619,140"
     },
     {
       "symbol": "CTBI",
@@ -4543,7 +4323,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.62",
-      "market_cap": "$1,243,426,690"
+      "market_cap": "$1,226,161,920"
     },
     {
       "symbol": "CVBF",
@@ -4553,7 +4333,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.47",
-      "market_cap": "$3,816,915,710"
+      "market_cap": "$3,696,491,780"
     },
     {
       "symbol": "DCOM",
@@ -4563,7 +4343,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.94",
-      "market_cap": "$1,769,734,910"
+      "market_cap": "$1,737,812,220"
     },
     {
       "symbol": "EGBN",
@@ -4573,7 +4353,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.39",
-      "market_cap": "$1,019,372,160"
+      "market_cap": "$1,020,591,870"
     },
     {
       "symbol": "EQBK",
@@ -4583,7 +4363,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.30",
-      "market_cap": "$977,950,850"
+      "market_cap": "$960,226,110"
     },
     {
       "symbol": "FBK",
@@ -4593,7 +4373,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.16",
-      "market_cap": "$2,589,463,300"
+      "market_cap": "$2,517,888,000"
     },
     {
       "symbol": "FBNC",
@@ -4603,7 +4383,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.19",
-      "market_cap": "$2,599,457,790"
+      "market_cap": "$2,523,283,200"
     },
     {
       "symbol": "FNLC",
@@ -4613,7 +4393,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "",
-      "market_cap": "$410,618,624"
+      "market_cap": "$398,651,168"
     },
     {
       "symbol": "FSBW",
@@ -4623,7 +4403,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.03",
-      "market_cap": "$332,355,968"
+      "market_cap": "$324,637,760"
     },
     {
       "symbol": "FULT",
@@ -4633,7 +4413,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.59",
-      "market_cap": "$4,376,021,500"
+      "market_cap": "$4,285,169,920"
     },
     {
       "symbol": "GCBC",
@@ -4643,7 +4423,17 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "",
-      "market_cap": "$592,657,150"
+      "market_cap": "$585,676,670"
+    },
+    {
+      "symbol": "GDHG",
+      "name": "Golden Heaven Group Holdings Ltd.",
+      "date": "2027-01-20",
+      "time": "2027-01-20T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": "",
+      "market_cap": "$2,937,362"
     },
     {
       "symbol": "GSBC",
@@ -4653,7 +4443,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.57",
-      "market_cap": "$836,119,810"
+      "market_cap": "$824,172,220"
     },
     {
       "symbol": "HAL",
@@ -4663,7 +4453,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.63",
-      "market_cap": "$26,790,623,200"
+      "market_cap": "$27,262,085,100"
     },
     {
       "symbol": "HBNC",
@@ -4673,7 +4463,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.55",
-      "market_cap": "$1,046,468,220"
+      "market_cap": "$1,020,280,900"
     },
     {
       "symbol": "JNJ",
@@ -4683,7 +4473,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$2.91",
-      "market_cap": "$663,238,080,000"
+      "market_cap": "$639,887,150,000"
     },
     {
       "symbol": "KMI",
@@ -4693,7 +4483,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.37",
-      "market_cap": "$71,442,825,000"
+      "market_cap": "$73,113,616,000"
     },
     {
       "symbol": "KNX",
@@ -4703,7 +4493,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.82",
-      "market_cap": "$10,217,511,900"
+      "market_cap": "$10,643,988,500"
     },
     {
       "symbol": "LOB",
@@ -4713,7 +4503,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.86",
-      "market_cap": "$1,526,295,810"
+      "market_cap": "$1,502,179,330"
     },
     {
       "symbol": "LSBK",
@@ -4723,7 +4513,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "",
-      "market_cap": "$144,027,328"
+      "market_cap": "$143,371,248"
     },
     {
       "symbol": "MMYT",
@@ -4733,7 +4523,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.51",
-      "market_cap": "$4,959,713,300"
+      "market_cap": "$4,991,693,300"
     },
     {
       "symbol": "MPB",
@@ -4743,7 +4533,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.88",
-      "market_cap": "$865,718,080"
+      "market_cap": "$849,498,560"
     },
     {
       "symbol": "NVEC",
@@ -4753,7 +4543,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "",
-      "market_cap": "$376,384,928"
+      "market_cap": "$409,227,808"
     },
     {
       "symbol": "ONB",
@@ -4763,7 +4553,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.66",
-      "market_cap": "$9,142,496,300"
+      "market_cap": "$8,968,497,200"
     },
     {
       "symbol": "OSBC",
@@ -4773,7 +4563,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.58",
-      "market_cap": "$1,229,591,550"
+      "market_cap": "$1,202,399,100"
     },
     {
       "symbol": "PLBC",
@@ -4783,7 +4573,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.52",
-      "market_cap": "$430,125,952"
+      "market_cap": "$427,557,824"
     },
     {
       "symbol": "PLD",
@@ -4793,7 +4583,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.55",
-      "market_cap": "$120,667,628,000"
+      "market_cap": "$121,760,719,000"
     },
     {
       "symbol": "PNFP",
@@ -4803,7 +4593,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$2.71",
-      "market_cap": "$14,817,465,300"
+      "market_cap": "$14,404,903,900"
     },
     {
       "symbol": "RDY",
@@ -4813,7 +4603,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.15",
-      "market_cap": "$12,620,013,600"
+      "market_cap": "$12,394,655,700"
     },
     {
       "symbol": "RLI",
@@ -4823,7 +4613,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.70",
-      "market_cap": "$6,568,930,800"
+      "market_cap": "$6,106,601,500"
     },
     {
       "symbol": "SCHW",
@@ -4833,7 +4623,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.72",
-      "market_cap": "$162,348,286,000"
+      "market_cap": "$161,381,728,000"
     },
     {
       "symbol": "SMBC",
@@ -4843,7 +4633,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.70",
-      "market_cap": "$742,093,700"
+      "market_cap": "$727,669,310"
     },
     {
       "symbol": "TCBX",
@@ -4853,7 +4643,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.97",
-      "market_cap": "$632,490,820"
+      "market_cap": "$617,121,220"
     },
     {
       "symbol": "TDY",
@@ -4863,7 +4653,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$6.76",
-      "market_cap": "$29,716,967,400"
+      "market_cap": "$30,596,722,700"
     },
     {
       "symbol": "TEL",
@@ -4873,7 +4663,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$3.30",
-      "market_cap": "$62,447,927,000"
+      "market_cap": "$63,402,619,000"
     },
     {
       "symbol": "TFC",
@@ -4883,7 +4673,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.22",
-      "market_cap": "$58,126,688,000"
+      "market_cap": "$56,556,667,000"
     },
     {
       "symbol": "TRST",
@@ -4893,7 +4683,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "",
-      "market_cap": "$948,196,420"
+      "market_cap": "$923,570,110"
     },
     {
       "symbol": "TRV",
@@ -4903,7 +4693,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$9.73",
-      "market_cap": "$83,472,597,000"
+      "market_cap": "$81,990,836,000"
     },
     {
       "symbol": "ADUR",
@@ -4913,7 +4703,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Nov/2026",
       "eps_forecast": "($0.10)",
-      "market_cap": "$307,336,032"
+      "market_cap": "$325,840,864"
     },
     {
       "symbol": "BLK",
@@ -4923,7 +4713,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$15.53",
-      "market_cap": "$180,205,961,000"
+      "market_cap": "$180,127,203,000"
     },
     {
       "symbol": "BSVN",
@@ -4933,7 +4723,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.72",
-      "market_cap": "$611,597,570"
+      "market_cap": "$599,361,340"
     },
     {
       "symbol": "FHN",
@@ -4943,7 +4733,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.54",
-      "market_cap": "$10,622,687,200"
+      "market_cap": "$10,387,255,300"
     },
     {
       "symbol": "GS",
@@ -4953,7 +4743,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$15.55",
-      "market_cap": "$234,459,824,000"
+      "market_cap": "$244,886,733,000"
     },
     {
       "symbol": "IIIN",
@@ -4963,7 +4753,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.11",
-      "market_cap": "$508,032,992"
+      "market_cap": "$512,484,320"
     },
     {
       "symbol": "JBHT",
@@ -4973,7 +4763,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$2.03",
-      "market_cap": "$21,586,659,300"
+      "market_cap": "$22,368,763,900"
     },
     {
       "symbol": "MS",
@@ -4983,7 +4773,17 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$2.93",
-      "market_cap": "$267,427,201,000"
+      "market_cap": "$273,593,303,000"
+    },
+    {
+      "symbol": "TRX",
+      "name": "TRX Gold Corporation",
+      "date": "2027-01-21",
+      "time": "2027-01-21T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Nov/2026",
+      "eps_forecast": "$0.02",
+      "market_cap": "$239,249,056"
     },
     {
       "symbol": "TSM",
@@ -4993,7 +4793,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$5.17",
-      "market_cap": "$1,832,599,680,000"
+      "market_cap": "$1,962,158,590,000"
     },
     {
       "symbol": "WABC",
@@ -5003,7 +4803,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "",
-      "market_cap": "$1,351,194,240"
+      "market_cap": "$1,335,719,040"
     },
     {
       "symbol": "WAFD",
@@ -5013,7 +4813,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.79",
-      "market_cap": "$2,004,843,900"
+      "market_cap": "$1,950,078,850"
     },
     {
       "symbol": "ATLO",
@@ -5023,7 +4823,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.70",
-      "market_cap": "$294,059,712"
+      "market_cap": "$289,365,376"
     },
     {
       "symbol": "BAH",
@@ -5033,7 +4833,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.47",
-      "market_cap": "$10,537,844,700"
+      "market_cap": "$10,325,546,000"
     },
     {
       "symbol": "BVFL",
@@ -5053,7 +4853,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.23",
-      "market_cap": "$35,298,054,000"
+      "market_cap": "$34,657,497,000"
     },
     {
       "symbol": "FCAP",
@@ -5063,7 +4863,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "",
-      "market_cap": "$215,393,856"
+      "market_cap": "$217,768,528"
     },
     {
       "symbol": "FCNCA",
@@ -5072,8 +4872,8 @@
       "time": "2027-01-22T12:00:00.000Z",
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
-      "eps_forecast": "$51.34",
-      "market_cap": "$24,043,026,400"
+      "eps_forecast": "$51.08",
+      "market_cap": "$24,204,419,100"
     },
     {
       "symbol": "HTCO",
@@ -5083,7 +4883,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Oct/2026",
       "eps_forecast": "",
-      "market_cap": "$8,173,942"
+      "market_cap": "$8,917,028"
     },
     {
       "symbol": "NRIM",
@@ -5093,7 +4893,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.65",
-      "market_cap": "$519,415,296"
+      "market_cap": "$514,966,336"
     },
     {
       "symbol": "OVLY",
@@ -5103,7 +4903,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "",
-      "market_cap": "$279,962,240"
+      "market_cap": "$275,583,872"
     },
     {
       "symbol": "RCBC",
@@ -5113,7 +4913,7 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$1.24",
-      "market_cap": "$814,636,990"
+      "market_cap": "$805,549,180"
     },
     {
       "symbol": "SLB",
@@ -5123,12 +4923,1192 @@
       "timing": "unspecified",
       "fiscal_quarter_ending": "Dec/2026",
       "eps_forecast": "$0.73",
-      "market_cap": "$73,240,592,000"
+      "market_cap": "$73,181,544,000"
+    },
+    {
+      "symbol": "AGNC",
+      "name": "AGNC Investment Corp.",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.37",
+      "market_cap": "$10,088,541,200"
+    },
+    {
+      "symbol": "AGYS",
+      "name": "Agilysys, Inc.",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.39",
+      "market_cap": "$3,353,730,560"
+    },
+    {
+      "symbol": "ARE",
+      "name": "Alexandria Real Estate Equities, Inc.",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.40",
+      "market_cap": "$7,654,360,600"
+    },
+    {
+      "symbol": "BKR",
+      "name": "Baker Hughes Company",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.65",
+      "market_cap": "$49,177,248,000"
+    },
+    {
+      "symbol": "BMRC",
+      "name": "Bank of Marin Bancorp",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.63",
+      "market_cap": "$425,445,152"
+    },
+    {
+      "symbol": "BOH",
+      "name": "Bank of Hawaii Corporation",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.58",
+      "market_cap": "$2,578,371,330"
+    },
+    {
+      "symbol": "BRO",
+      "name": "Brown & Brown, Inc.",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.92",
+      "market_cap": "$24,462,272,500"
+    },
+    {
+      "symbol": "CBK",
+      "name": "Commercial Bancgroup, Inc.",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "",
+      "market_cap": "$446,952,352"
+    },
+    {
+      "symbol": "CBNK",
+      "name": "Capital Bancorp, Inc.",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.97",
+      "market_cap": "$657,157,180"
+    },
+    {
+      "symbol": "CHMG",
+      "name": "Chemung Financial Corp",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$2.14",
+      "market_cap": "$377,048,160"
+    },
+    {
+      "symbol": "CR",
+      "name": "Crane Company",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.85",
+      "market_cap": "$12,639,436,800"
+    },
+    {
+      "symbol": "CZWI",
+      "name": "Citizens Community Bancorp, Inc.",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.51",
+      "market_cap": "$223,669,504"
+    },
+    {
+      "symbol": "DSY",
+      "name": "Big Tree Cloud Holdings Limited",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": "",
+      "market_cap": "$13,970,507"
+    },
+    {
+      "symbol": "DX",
+      "name": "Dynex Capital, Inc.",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "",
+      "market_cap": "$2,604,059,900"
+    },
+    {
+      "symbol": "EFSC",
+      "name": "Enterprise Financial Services Corporation",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.48",
+      "market_cap": "$2,111,733,890"
+    },
+    {
+      "symbol": "EFSI",
+      "name": "Eagle Financial Services Inc",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.78",
+      "market_cap": "$241,431,488"
+    },
+    {
+      "symbol": "FRBA",
+      "name": "First Bank",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.46",
+      "market_cap": "$480,067,104"
+    },
+    {
+      "symbol": "FRME",
+      "name": "First Merchants Corporation",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1",
+      "market_cap": "$2,410,556,930"
+    },
+    {
+      "symbol": "FSBC",
+      "name": "Five Star Bancorp",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.87",
+      "market_cap": "$1,021,969,410"
+    },
+    {
+      "symbol": "FSUN",
+      "name": "FIRSTSUN CAPITAL BANCORP",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.05",
+      "market_cap": "$1,546,940,670"
+    },
+    {
+      "symbol": "GABC",
+      "name": "German American Bancorp, Inc.",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.02",
+      "market_cap": "$1,783,495,680"
+    },
+    {
+      "symbol": "GGG",
+      "name": "Graco Inc.",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.80",
+      "market_cap": "$11,587,103,700"
+    },
+    {
+      "symbol": "HBCP",
+      "name": "Home Bancorp, Inc.",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.48",
+      "market_cap": "$466,591,744"
+    },
+    {
+      "symbol": "HBT",
+      "name": "HBT Financial, Inc.",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.83",
+      "market_cap": "$1,280,069,500"
+    },
+    {
+      "symbol": "LKFN",
+      "name": "Lakeland Financial Corporation",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.13",
+      "market_cap": "$1,476,387,710"
+    },
+    {
+      "symbol": "MNSB",
+      "name": "MainStreet Bancshares, Inc.",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.50",
+      "market_cap": "$132,669,120"
+    },
+    {
+      "symbol": "NBN",
+      "name": "Northeast Bank",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$3.46",
+      "market_cap": "$1,141,403,260"
+    },
+    {
+      "symbol": "NBTB",
+      "name": "NBT Bancorp Inc.",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.09",
+      "market_cap": "$2,608,507,900"
+    },
+    {
+      "symbol": "NUE",
+      "name": "Nucor Corporation",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$5.58",
+      "market_cap": "$60,471,742,000"
+    },
+    {
+      "symbol": "NWBI",
+      "name": "Northwest Bancshares, Inc.",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.36",
+      "market_cap": "$2,100,510,080"
+    },
+    {
+      "symbol": "OST",
+      "name": "Ostin Technology Group Co., Ltd.",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": "",
+      "market_cap": "$10,156,304"
+    },
+    {
+      "symbol": "PEBK",
+      "name": "Peoples Bancorp of North Carolina, Inc.",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "",
+      "market_cap": "$221,736,496"
+    },
+    {
+      "symbol": "PRK",
+      "name": "Park National Corporation",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$3.35",
+      "market_cap": "$3,084,604,930"
+    },
+    {
+      "symbol": "RBB",
+      "name": "RBB Bancorp",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.58",
+      "market_cap": "$410,633,184"
+    },
+    {
+      "symbol": "RYAAY",
+      "name": "Ryanair Holdings plc",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "($0.06)",
+      "market_cap": "$27,464,747,000"
+    },
+    {
+      "symbol": "SANM",
+      "name": "Sanmina Corporation",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$2.54",
+      "market_cap": "$8,749,788,200"
+    },
+    {
+      "symbol": "SPFI",
+      "name": "South Plains Financial, Inc.",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.97",
+      "market_cap": "$760,688,060"
+    },
+    {
+      "symbol": "STLD",
+      "name": "Steel Dynamics, Inc.",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$6.02",
+      "market_cap": "$32,394,299,400"
+    },
+    {
+      "symbol": "TFIN",
+      "name": "Triumph Financial, Inc.",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.76",
+      "market_cap": "$1,314,726,140"
+    },
+    {
+      "symbol": "TSBK",
+      "name": "Timberland Bancorp, Inc.",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "",
+      "market_cap": "$358,069,504"
+    },
+    {
+      "symbol": "WAL",
+      "name": "Western Alliance Bancorporation",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$2.47",
+      "market_cap": "$7,458,597,900"
+    },
+    {
+      "symbol": "WRB",
+      "name": "W.R. Berkley Corporation",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.20",
+      "market_cap": "$28,550,987,800"
+    },
+    {
+      "symbol": "WSFS",
+      "name": "WSFS Financial Corporation",
+      "date": "2027-01-25",
+      "time": "2027-01-25T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.73",
+      "market_cap": "$3,866,366,980"
+    },
+    {
+      "symbol": "AAL",
+      "name": "American Airlines Group, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "($0.79)",
+      "market_cap": "$8,342,366,200"
+    },
+    {
+      "symbol": "AIT",
+      "name": "Applied Industrial Technologies, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$2.80",
+      "market_cap": "$11,074,994,200"
+    },
+    {
+      "symbol": "AKO.A",
+      "name": "Embotelladora Andina S.A.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "",
+      "market_cap": "$4,448,881,700"
+    },
+    {
+      "symbol": "AKO.B",
+      "name": "Embotelladora Andina S.A.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.71",
+      "market_cap": "$4,448,881,700"
+    },
+    {
+      "symbol": "AUBN",
+      "name": "Auburn National Bancorporation, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "",
+      "market_cap": "$86,673,024"
+    },
+    {
+      "symbol": "BA",
+      "name": "Boeing Company (The)",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "($0.47)",
+      "market_cap": "$137,545,531,000"
+    },
+    {
+      "symbol": "BPOP",
+      "name": "Popular, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$3.83",
+      "market_cap": "$9,178,304,500"
+    },
+    {
+      "symbol": "BUSE",
+      "name": "First Busey Corporation",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.67",
+      "market_cap": "$2,198,235,650"
+    },
+    {
+      "symbol": "BWB",
+      "name": "Bridgewater Bancshares, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.49",
+      "market_cap": "$566,728,320"
+    },
+    {
+      "symbol": "BXP",
+      "name": "BXP, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.84",
+      "market_cap": "$10,084,295,700"
+    },
+    {
+      "symbol": "CAC",
+      "name": "Camden National Corporation",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.38",
+      "market_cap": "$962,356,860"
+    },
+    {
+      "symbol": "CBC",
+      "name": "Central Bancompany, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.49",
+      "market_cap": "$8,694,364,200"
+    },
+    {
+      "symbol": "CBFV",
+      "name": "CB Financial Services, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.85",
+      "market_cap": "$197,155,456"
+    },
+    {
+      "symbol": "CBU",
+      "name": "Community Financial System, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.20",
+      "market_cap": "$3,243,324,670"
+    },
+    {
+      "symbol": "CCBG",
+      "name": "Capital City Bank Group",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.86",
+      "market_cap": "$845,685,310"
+    },
+    {
+      "symbol": "CCNE",
+      "name": "CNB Financial Corporation",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.90",
+      "market_cap": "$982,409,600"
+    },
+    {
+      "symbol": "CFFI",
+      "name": "C&F Financial Corporation",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$2.53",
+      "market_cap": "$344,963,712"
+    },
+    {
+      "symbol": "CMTV",
+      "name": "Community Bancorp.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "",
+      "market_cap": "$269,457,280"
+    },
+    {
+      "symbol": "CVLT",
+      "name": "Commvault Systems, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.75",
+      "market_cap": "$6,682,662,400"
+    },
+    {
+      "symbol": "ENVA",
+      "name": "Enova International, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$4.47",
+      "market_cap": "$3,938,561,790"
+    },
+    {
+      "symbol": "FBP",
+      "name": "First BanCorp.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.59",
+      "market_cap": "$3,571,503,100"
+    },
+    {
+      "symbol": "FCBC",
+      "name": "First Community Bankshares, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.79",
+      "market_cap": "$819,446,140"
+    },
+    {
+      "symbol": "FCBM",
+      "name": "First Carolina Financial Services, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.27",
+      "market_cap": "$411,986,240"
+    },
+    {
+      "symbol": "FCF",
+      "name": "First Commonwealth Financial Corporation",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.49",
+      "market_cap": "$1,931,769,340"
+    },
+    {
+      "symbol": "FFIV",
+      "name": "F5, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$3.36",
+      "market_cap": "$18,976,229,400"
+    },
+    {
+      "symbol": "FNWD",
+      "name": "Finward Bancorp",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "",
+      "market_cap": "$178,424,176"
+    },
+    {
+      "symbol": "FRAF",
+      "name": "Franklin Financial Services Corporation",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "",
+      "market_cap": "$305,101,312"
+    },
+    {
+      "symbol": "GM",
+      "name": "General Motors Company",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$2.48",
+      "market_cap": "$72,224,702,000"
+    },
+    {
+      "symbol": "HAFC",
+      "name": "Hanmi Financial Corporation",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.85",
+      "market_cap": "$909,358,590"
+    },
+    {
+      "symbol": "HCA",
+      "name": "HCA Healthcare, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$8.16",
+      "market_cap": "$97,391,952,000"
+    },
+    {
+      "symbol": "HOPE",
+      "name": "Hope Bancorp, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.29",
+      "market_cap": "$1,542,044,160"
+    },
+    {
+      "symbol": "INIO",
+      "name": "INNIO N.V.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.17",
+      "market_cap": "$11,392,499,700"
+    },
+    {
+      "symbol": "IVZ",
+      "name": "Invesco Plc",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.79",
+      "market_cap": "$13,023,242,200"
+    },
+    {
+      "symbol": "JBLU",
+      "name": "JetBlue Airways Corporation",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "($0.60)",
+      "market_cap": "$1,433,937,020"
+    },
+    {
+      "symbol": "KMB",
+      "name": "Kimberly-Clark Corporation",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.66",
+      "market_cap": "$65,933,275,000"
+    },
+    {
+      "symbol": "LOGI",
+      "name": "Logitech International S.A.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.46",
+      "market_cap": "$14,004,581,400"
+    },
+    {
+      "symbol": "LRN",
+      "name": "Stride, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$2.46",
+      "market_cap": "$3,332,792,060"
+    },
+    {
+      "symbol": "MANH",
+      "name": "Manhattan Associates, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.91",
+      "market_cap": "$14,721,012,700"
+    },
+    {
+      "symbol": "MRTN",
+      "name": "Marten Transport, Ltd.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.07",
+      "market_cap": "$991,372,670"
+    },
+    {
+      "symbol": "NBHC",
+      "name": "National Bank Holdings Corporation",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.95",
+      "market_cap": "$1,554,729,340"
+    },
+    {
+      "symbol": "NEE",
+      "name": "NextEra Energy, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.59",
+      "market_cap": "$179,802,046,000"
+    },
+    {
+      "symbol": "NOC",
+      "name": "Northrop Grumman Corporation",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$7.97",
+      "market_cap": "$78,838,686,000"
+    },
+    {
+      "symbol": "NXT",
+      "name": "Nextpower Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.76",
+      "market_cap": "$11,853,305,900"
+    },
+    {
+      "symbol": "OBMT",
+      "name": "Opportunity Bancorp, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.56",
+      "market_cap": "$155,325,904"
+    },
+    {
+      "symbol": "ORRF",
+      "name": "Orrstown Financial Services, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.78",
+      "market_cap": "$808,853,380"
+    },
+    {
+      "symbol": "OVBC",
+      "name": "Ohio Valley Banc Corp.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "",
+      "market_cap": "$206,388,960"
+    },
+    {
+      "symbol": "PCAR",
+      "name": "PACCAR Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.70",
+      "market_cap": "$58,263,081,000"
+    },
+    {
+      "symbol": "PDLB",
+      "name": "Ponce Financial Group, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.46",
+      "market_cap": "$513,038,112"
+    },
+    {
+      "symbol": "PFS",
+      "name": "Provident Financial Services, Inc",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.62",
+      "market_cap": "$2,831,401,220"
+    },
+    {
+      "symbol": "PII",
+      "name": "Polaris Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.44",
+      "market_cap": "$3,611,383,300"
+    },
+    {
+      "symbol": "PKG",
+      "name": "Packaging Corporation of America",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$2.80",
+      "market_cap": "$22,045,583,400"
+    },
+    {
+      "symbol": "PPG",
+      "name": "PPG Industries, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.69",
+      "market_cap": "$27,442,407,400"
+    },
+    {
+      "symbol": "PROV",
+      "name": "Provident Financial Holdings, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.33",
+      "market_cap": "$111,468,784"
+    },
+    {
+      "symbol": "QCRH",
+      "name": "QCR Holdings, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$2.22",
+      "market_cap": "$1,526,906,240"
+    },
+    {
+      "symbol": "QNBC",
+      "name": "QNB Corp.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.18",
+      "market_cap": "$284,360,608"
+    },
+    {
+      "symbol": "RNST",
+      "name": "Renasant Corporation",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.94",
+      "market_cap": "$3,535,537,410"
+    },
+    {
+      "symbol": "ROP",
+      "name": "Roper Technologies, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$5.98",
+      "market_cap": "$47,816,770,000"
+    },
+    {
+      "symbol": "RTX",
+      "name": "RTX Corporation",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.82",
+      "market_cap": "$270,171,488,000"
+    },
+    {
+      "symbol": "RVSB",
+      "name": "Riverview Bancorp Inc",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.09",
+      "market_cap": "$127,220,208"
+    },
+    {
+      "symbol": "SFBC",
+      "name": "Sound Financial Bancorp, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "",
+      "market_cap": "$115,634,208"
+    },
+    {
+      "symbol": "SSBI",
+      "name": "Summit State Bank",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "",
+      "market_cap": "$76,807,728"
+    },
+    {
+      "symbol": "STX",
+      "name": "Seagate Technology Holdings PLC",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$8.97",
+      "market_cap": "$136,278,950,000"
+    },
+    {
+      "symbol": "SYBT",
+      "name": "Stock Yards Bancorp, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.41",
+      "market_cap": "$2,328,371,200"
+    },
+    {
+      "symbol": "SYF",
+      "name": "Synchrony Financial",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$2",
+      "market_cap": "$20,882,808,800"
+    },
+    {
+      "symbol": "SYY",
+      "name": "Sysco Corporation",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.06",
+      "market_cap": "$39,721,329,000"
+    },
+    {
+      "symbol": "TRMK",
+      "name": "Trustmark Corporation",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.02",
+      "market_cap": "$2,548,424,700"
+    },
+    {
+      "symbol": "TXN",
+      "name": "Texas Instruments Incorporated",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$2.61",
+      "market_cap": "$269,562,249,000"
+    },
+    {
+      "symbol": "UMBF",
+      "name": "UMB Financial Corporation",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$3.33",
+      "market_cap": "$9,680,164,900"
+    },
+    {
+      "symbol": "UNH",
+      "name": "UnitedHealth Group Incorporated",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$2.28",
+      "market_cap": "$314,145,538,000"
+    },
+    {
+      "symbol": "UNP",
+      "name": "Union Pacific Corporation",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$3.31",
+      "market_cap": "$179,861,766,000"
+    },
+    {
+      "symbol": "UPS",
+      "name": "United Parcel Service, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$2.77",
+      "market_cap": "$98,174,419,000"
+    },
+    {
+      "symbol": "WCCB",
+      "name": "West Coast Community Bancorp",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.39",
+      "market_cap": "$641,182,980"
+    },
+    {
+      "symbol": "WNEB",
+      "name": "Western New England Bancorp, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.26",
+      "market_cap": "$262,957,360"
+    },
+    {
+      "symbol": "WRLD",
+      "name": "World Acceptance Corporation",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$1.04",
+      "market_cap": "$550,268,030"
+    },
+    {
+      "symbol": "WSBC",
+      "name": "WesBanco, Inc.",
+      "date": "2027-01-26",
+      "time": "2027-01-26T12:00:00.000Z",
+      "timing": "unspecified",
+      "fiscal_quarter_ending": "Dec/2026",
+      "eps_forecast": "$0.89",
+      "market_cap": "$3,532,252,670"
     }
   ],
   "stats": {
     "requested_weekdays": 87,
-    "events": 512,
+    "events": 610,
     "failed_dates": 0,
     "failures": []
   }
