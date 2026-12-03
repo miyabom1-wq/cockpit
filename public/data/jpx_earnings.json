@@ -1,6 +1,6 @@
 {
   "schema": "vantage-jpx-earnings-v1",
-  "generated_at": "2026-12-02T05:55:27.354798Z",
+  "generated_at": "2026-12-03T10:22:26.440023Z",
   "source_page": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/",
   "source_files": [
     {
@@ -12,23 +12,11 @@
     {
       "url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
       "label": "",
-      "events": 216,
+      "events": 215,
       "bytes": 31671
     }
   ],
   "events": [
-    {
-      "symbol": "2593.T",
-      "code": "2593",
-      "name": "伊藤園",
-      "date": "2026-12-01",
-      "time": "2026-12-01T14:59:00.000Z",
-      "period": "2027-04-3000:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
     {
       "symbol": "4750.T",
       "code": "4750",
@@ -2613,8 +2601,8 @@
   "stats": {
     "links_found": 2,
     "files_processed": 2,
-    "raw_rows": 216,
-    "unique_future_events": 216,
+    "raw_rows": 215,
+    "unique_future_events": 215,
     "warnings": []
   }
 }
