@@ -1,12 +1,12 @@
 {
   "schema": "vantage-jpx-earnings-v1",
-  "generated_at": "2026-12-04T17:09:36.684146Z",
+  "generated_at": "2026-12-07T21:58:49.002016Z",
   "source_page": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/",
   "source_files": [
     {
       "url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
       "label": "",
-      "events": 215,
+      "events": 204,
       "bytes": 30947
     },
     {
@@ -17,138 +17,6 @@
     }
   ],
   "events": [
-    {
-      "symbol": "1873.T",
-      "code": "1873",
-      "name": "日本ハウスホールディングス",
-      "date": "2026-12-04",
-      "time": "2026-12-04T14:59:00.000Z",
-      "period": "2027-04-3000:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
-    {
-      "symbol": "2910.T",
-      "code": "2910",
-      "name": "ロック・フィールド",
-      "date": "2026-12-04",
-      "time": "2026-12-04T14:59:00.000Z",
-      "period": "2027-04-3000:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
-    {
-      "symbol": "3172.T",
-      "code": "3172",
-      "name": "ティーライフ",
-      "date": "2026-12-04",
-      "time": "2026-12-04T14:59:00.000Z",
-      "period": "2027-07-3100:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
-    {
-      "symbol": "3662.T",
-      "code": "3662",
-      "name": "エイチームホールディングス",
-      "date": "2026-12-04",
-      "time": "2026-12-04T14:59:00.000Z",
-      "period": "2027-07-3100:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
-    {
-      "symbol": "3816.T",
-      "code": "3816",
-      "name": "大和コンピューター",
-      "date": "2026-12-04",
-      "time": "2026-12-04T14:59:00.000Z",
-      "period": "2027-07-3100:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
-    {
-      "symbol": "436A.T",
-      "code": "436A",
-      "name": "サイバーソリューションズ",
-      "date": "2026-12-04",
-      "time": "2026-12-04T14:59:00.000Z",
-      "period": "2027-04-3000:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
-    {
-      "symbol": "4707.T",
-      "code": "4707",
-      "name": "キタック",
-      "date": "2026-12-04",
-      "time": "2026-12-04T14:59:00.000Z",
-      "period": "2026-10-2000:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
-    {
-      "symbol": "6040.T",
-      "code": "6040",
-      "name": "日本スキー場開発",
-      "date": "2026-12-04",
-      "time": "2026-12-04T14:59:00.000Z",
-      "period": "2027-07-3100:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
-    {
-      "symbol": "6696.T",
-      "code": "6696",
-      "name": "トラース・オン・プロダクト",
-      "date": "2026-12-04",
-      "time": "2026-12-04T14:59:00.000Z",
-      "period": "2027-01-3100:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
-    {
-      "symbol": "7265.T",
-      "code": "7265",
-      "name": "エイケン工業",
-      "date": "2026-12-04",
-      "time": "2026-12-04T14:59:00.000Z",
-      "period": "2026-10-3100:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
-    {
-      "symbol": "9678.T",
-      "code": "9678",
-      "name": "カナモト",
-      "date": "2026-12-04",
-      "time": "2026-12-04T14:59:00.000Z",
-      "period": "2026-10-3100:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
     {
       "symbol": "3854.T",
       "code": "3854",
@@ -7629,8 +7497,8 @@
   "stats": {
     "links_found": 2,
     "files_processed": 2,
-    "raw_rows": 634,
-    "unique_future_events": 634,
+    "raw_rows": 623,
+    "unique_future_events": 623,
     "warnings": []
   }
 }
