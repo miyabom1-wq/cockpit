@@ -1,12 +1,12 @@
 {
   "schema": "vantage-jpx-earnings-v1",
-  "generated_at": "2026-12-07T21:58:49.002016Z",
+  "generated_at": "2026-12-08T20:36:43.443498Z",
   "source_page": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/",
   "source_files": [
     {
       "url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
       "label": "",
-      "events": 204,
+      "events": 201,
       "bytes": 30947
     },
     {
@@ -17,42 +17,6 @@
     }
   ],
   "events": [
-    {
-      "symbol": "3854.T",
-      "code": "3854",
-      "name": "アイル",
-      "date": "2026-12-07",
-      "time": "2026-12-07T14:59:00.000Z",
-      "period": "2027-07-3100:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
-    {
-      "symbol": "5971.T",
-      "code": "5971",
-      "name": "共和工業所",
-      "date": "2026-12-07",
-      "time": "2026-12-07T14:59:00.000Z",
-      "period": "2027-04-3000:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
-    {
-      "symbol": "7856.T",
-      "code": "7856",
-      "name": "萩原工業",
-      "date": "2026-12-07",
-      "time": "2026-12-07T14:59:00.000Z",
-      "period": "2026-10-3100:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
     {
       "symbol": "1436.T",
       "code": "1436",
@@ -7497,8 +7461,8 @@
   "stats": {
     "links_found": 2,
     "files_processed": 2,
-    "raw_rows": 623,
-    "unique_future_events": 623,
+    "raw_rows": 620,
+    "unique_future_events": 620,
     "warnings": []
   }
 }
