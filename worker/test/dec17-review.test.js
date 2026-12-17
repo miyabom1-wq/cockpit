@@ -86,3 +86,38 @@ test('late timestamps of the actual Dec 16 cash index snapshots remain usable',(
   assert.match(f.freshness_label,/引け後配信/);
  }
 });
+import {conditionStats} from '../src/services/condition-stats.js';
+function stage(d,w,n){
+ const date='2026-12-16';
+ const stocks=Array.from({length:20},(_,i)=>({assessment_usable:true,date,change_pct:i<n?1:-1,div25:i<n?1:-1}));
+ return {market:'us',complete:true,kind:'confirmed',trade_date:date,stocks,risk_gate:{block_new_entries:true},
+  macro:{'S&P500':{date,assessment_usable:true,ret5:w,change_pct:d}}};
+}
+test('eight observable states do not override risk gate',()=>{
+ [[1,1,11],[-1,1,13],[1,1,8],[-1,-1,6],[-3,-3,3],[1,-1,8],[1,-1,12],[2,3,18]].forEach(([d,w,n],i)=>{
+   const r=desk.participation(stage(d,w,n));
+   assert.equal(r.score,n*5);
+   assert.ok(r.lines[0].includes('R'+(i+1)+' '));
+   assert.match(r.lines[2],/抑制/);
+ });
+});
+test('mixed dates, nulls and intraday inputs never count as zero',()=>{
+ const s=stage(1,1,14);
+ s.stocks[0].div25=null;
+ s.stocks[1].date='2026-12-15';
+ assert.equal(desk.participation(s).score,67);
+ for(let i=2;i<5;i++)s.stocks[i].assessment_usable=false;
+ assert.equal(desk.participation(s).score,null);
+ assert.equal(desk.participation({...stage(1,1,10),kind:'intraday'}).score,null);
+});
+test('fixed slices exclude invalid trades and isolate markets',()=>{
+ const t={market:'us',status:'trade',features:{market_regime:'up',vol_ratio:1.5},return_pct:2};
+ const rows=conditionStats([t,{...t,return_pct:-1,features:{}},{...t,status:'gap_skip'},{...t,market:'jp',return_pct:0}]);
+ assert.deepEqual(rows.us.all,{n:2,win:50,mean:.5});
+ assert.equal(rows.jp.all.win,0);
+ assert.equal(rows.us.high.n,1);
+ assert.equal(rows.us.low,undefined);
+ const bt={result_usable:true,strategies:{A:{conditions:rows}}};
+ assert.match(desk.conditions(bt)[0],/少数につき保留/);
+ assert.equal(desk.conditions({...bt,using_previous_complete:true}).length,0);
+});

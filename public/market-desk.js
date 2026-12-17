@@ -4,6 +4,57 @@ window.VantageDesk=(()=>{
  const ok=x=>x?.assessment_usable===true&&/^\d{4}-\d\d-\d\d$/.test(x.date)&&
    [x.change_pct,x.ret5].every(v=>['string','number'].includes(typeof v)&&String(v).trim()&&Number.isFinite(+v)&&+v>-100);
  const fmt=n=>(n>0?'+':'')+n.toFixed(2)+'%';
+ const number=v=>['string','number'].includes(typeof v)&&String(v).trim()!==''&&Number.isFinite(+v);
+ function participation(st){
+  const jp=st?.market==='jp',title=jp?'日本':'米国';
+  const ix=st?.macro?.[jp?'日経平均':'S&P500'];
+  const wait=reason=>({score:null,lines:[title+' ｜ 判定保留　'+reason]});
+  if(!['jp','us'].includes(st?.market)||!st.complete||st.is_stale||st.kind!=='confirmed')
+   return wait('当日の確定データ待ち');
+  if(!ok(ix)||ix.date!==st.trade_date||/場中|時間外/.test(ix.freshness_label||''))return wait('指数の終値と基準日を確認中');
+  const all=Object.values(st.stocks||{});
+  const usable=all.filter(x=>x?.assessment_usable===true&&x.date===ix.date&&
+    x.data_quality?.close_confirmed!==false&&number(x.change_pct)&&number(x.div25));
+  const n=usable.length;
+  if(n<10||n<all.length*.8)return wait('有効 '+n+'/'+all.length+'銘柄（10銘柄以上・80%以上が必要）');
+  const up=usable.filter(x=>+x.change_pct>0).length;
+  const above=usable.filter(x=>+x.div25>0).length;
+  const day=+ix.change_pct,week=+ix.ret5;
+  const score=Math.round(100*(up+above)/(2*n));
+  const regime=day>0&&week>0?(score>=70?'R8 全面高に近い上昇':score>=50?'R1 上昇優勢':'R3 指数先行'):
+   day<=0&&week>0?(score>=50?'R2 押し目候補':'R3 上昇の広がり低下'):
+   day>0?(score>=50?'R7 反発初動':'R6 戻り限定'):
+   day<=-2&&up/n<=.2?'R5 全面安':day<0&&week<0?'R4 下落優勢':'R6 方向待ち';
+  const gate=st.risk_gate;
+  const hold=gate?.block_new_entries!==false||!gate.level||gate.level==='unknown';
+  const line=title+' '+ix.date+' ｜ '+regime+' ／ 参加度 '+score+'/100';
+  return {score,lines:[line,'上昇 '+up+'/'+n+' ・ 25日線超 '+above+'/'+n+' ・ 集計外 '+(all.length-n)+'銘柄',
+   '指数 '+fmt(day)+' ／ 5日 '+fmt(week)+' ・ '+(hold?'新規判定保留・抑制':gate.label||gate.level)]};
+ }
+ function breadthHtml(st,escape){
+  const [title,...detail]=participation(st).lines;
+  return `<details class="signal-guide"><summary>${escape(title)}</summary>
+  <div style="padding:12px;font-size:12px;line-height:1.8">${detail.map(x=>escape(x)+'<br>').join('')}
+  <b>ノーポジションの機会損失を考える目安</b><br>
+  登録銘柄の上昇比率と25日線超の比率を等分。点数が高いほど上昇が広く、上昇確率や推奨投資比率は示しません。
+  日経平均またはS&amp;P500の日次・5日騰落と参加度（50・70点）で区分。日次−2%以下で上昇銘柄が2割以下の下落局面はR5。未検証の参考区分で、既存の新規抑制を優先します。</div></details>`;
+ }
+ function conditions(bt){
+  if(!bt?.result_usable||bt.using_previous_complete)return [];
+  const lines=[];
+  for(const [key,s] of Object.entries(bt.strategies||{})){
+   for(const [market,label] of [['jp','日本'],['us','米国']]){
+    const rows=s.conditions?.[market];
+    if(!rows?.all)continue;
+    lines.push(label+' '+key.replace('_','→')+' ｜ '+Object.entries({all:'全体',up:'上向き',weak:'弱い',neutral:'その他',high:'出来高1.5倍以上',low:'1.5倍未満'}).flatMap(([k,title])=>{
+     const x=rows[k];
+     if(!x?.n)return [];
+     return [title+' '+(x.n<20?'少数につき保留':fmt(x.mean)+'・勝率'+x.win+'%')+' (n='+x.n+')'];
+    }).join(' ／ '));
+   }
+  }
+  return lines;
+ }
  function report(st){
   const m=st?.macro||{};
   const rows=pairs.map(([a,b])=>{
@@ -55,5 +106,5 @@ window.VantageDesk=(()=>{
   <output style="display:block;color:var(--teal);font-weight:700" aria-live="polite"></output>
   指数とCFDの価格は異なります。証拠金・取引単位・為替・コストは未反映。急変時の損失は試算を超えます。</form></div></details>`;
  }
- return {report,size,html,update,toggle(open){expanded=open}};
+ return {participation,breadthHtml,conditions,report,size,html,update,toggle(open){expanded=open}};
 })();

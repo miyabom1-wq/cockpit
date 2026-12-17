@@ -1,3 +1,4 @@
+import { conditionStats } from './condition-stats.js';
 import { readBacktestRuntime } from './backtest-runtime.js';
 import { newMomentumStudy, recordMomentumStudy, summarizeMomentumStudy } from '../engine/momentum-study.js';
 import { BACKTEST_VERSION, ENGINE_VERSION, LIMITS } from '../config.js';
@@ -268,7 +269,7 @@ function summaryFromState(s,includeSelective=s.status==='complete'){
   for(const [k,d] of Object.entries(STRATEGIES)){
     const t=s.pools[k]||[],recent=t.filter(x=>x.signal_date>=new Date(Date.now()-365*86400000).toISOString().slice(0,10));
     const market_metrics={},market_recent_metrics={};for(const market of ['jp','us']){market_metrics[market]=metric(t.filter(x=>x.market===market));market_recent_metrics[market]=metric(recent.filter(x=>x.market===market));}
-    strategies[k]={...d,metrics:metric(t),recent_metrics:metric(recent),market_metrics,market_recent_metrics};
+    strategies[k]={...d,metrics:metric(t),recent_metrics:metric(recent),market_metrics,market_recent_metrics,...(s.status==='complete'?{conditions:conditionStats(t)}:{})};
   }
   const symbols=[];for(const x of s.symbol_summaries||[])for(const [k,v] of Object.entries(x.strategies||{}))if(v.metrics?.trades)symbols.push({symbol:x.symbol,name:x.name,market:x.market,strategy:k,...v.metrics});
   const integrity=integrityFromState(s),usable=s.status==='complete'&&integrity.valid;
@@ -379,6 +380,12 @@ export async function runBacktestStep(env,count=1,force=false,{scheduled=false}=
 
 async function backtestDashboard(env){
   const s=await loadState(env,false),saved=parseJson(await env.COCKPIT_KV.get(SUMMARY),null),partial=parseJson(await env.COCKPIT_KV.get(PARTIAL),null);
+  // Upgrade previous summaries on read, without writing KV or rerunning rule selection.
+  if(s.status==='complete'&&saved?.version===BACKTEST_VERSION&&saved.result_usable&&s.finished_at&&s.finished_at===saved.cycle_finished_at){
+    for(const [key,row] of Object.entries(saved.strategies||{})){
+      if(!row.conditions&&Array.isArray(s.pools?.[key]))row.conditions=conditionStats(s.pools[key]);
+    }
+  }
   if(['complete','failed'].includes(s.status)&&saved?.version===BACKTEST_VERSION)return{ok:true,...saved};
   if(saved?.version===BACKTEST_VERSION&&saved.result_usable)return{ok:true,...saved,status:'running',progress:summaryFromState(s,false).progress,integrity:integrityFromState(s),using_previous_complete:true,next_symbol:s.queue[s.cursor]||s.retry_queue?.[0]||null};
   const base=partial?.version===BACKTEST_VERSION?{...partial,...summaryFromState(s,false)}:summaryFromState(s,false);
