@@ -130,6 +130,7 @@ function isCorporateEarnings(event){
   return true;
 }
 function timeLabel(event){
+  if(event.us_date)return event.us_date+' 米東部日付・'+event.time_note;
   const date=shortDate(event?.time);
   const note=String(event?.time_note||'').trim();
   const cleaned=note
@@ -150,6 +151,7 @@ function marketOf(event){
 function dText(event){
   const diff=new Date(event.time).getTime()-Date.now();
   if(!Number.isFinite(diff))return'';
+  if(event.event_until&&diff<=0)return Date.parse(event.event_until)>=Date.now()?'発表要確認':'予定日経過';
   if(diff<0)return'発表済み';
   if(diff<=86400000)return'24h以内';
   return Math.ceil(diff/86400000)+'日';
@@ -208,7 +210,7 @@ function resultsHtml(event){
   return '<div class="v59-results">'+values+(event.unit?'<span>'+esc(event.unit)+'</span>':'')+(surprise(event)?'<span>'+esc(surprise(event))+'</span>':'')+'</div>';
 }
 function eventRow(event){
-  const source=srcInfo(event),past=Date.parse(event.time)<Date.now(),url=sourceUrl(event);
+  const source=srcInfo(event),past=Date.parse(event.event_until||event.time)<Date.now(),url=sourceUrl(event);
   return `
     <div class="v59-eventrow ${past?'released':''}">
       <div class="v59-eventmain">

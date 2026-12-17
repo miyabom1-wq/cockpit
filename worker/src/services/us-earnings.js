@@ -1,3 +1,4 @@
+import { isUsDst } from '../data/calendar.js';
 import { parseJson, nowIso, normalizeSymbol } from '../utils.js';
 
 const DAY=86400000;
@@ -68,10 +69,19 @@ export function usEventsFromDataset(dataset,tracked=[],now=Date.now()){
     const ms=Date.parse(time);
     if(!Number.isFinite(ms)||ms<now-7*DAY||ms>now+120*DAY)continue;
     const timing=String(row.timing||'unspecified');
+    // Nasdaq supplies a session, not an announcement timestamp. Keep
+    // the original US date for identity, and a separate expiry for UI flags.
+    const date=new Date(ms).toISOString().slice(0,10);
+    const midnight=Date.parse(date+'T00:00:00Z')+(isUsDst(new Date(ms))?4:5)*3600000;
+    const start=midnight+(timing==='after_hours'?16:timing==='pre_market'?4:0)*3600000;
+    const end=midnight+(timing==='pre_market'?9.5:24)*3600000;
     out.push({
       id:`nasdaq-${symbol.toLowerCase()}-${String(row.date||time).slice(0,10)}`,
       name:`${item.name||row.name||symbol} 決算予定`,
-      time,
+      time:new Date(start).toISOString(),
+      event_until:new Date(end-1).toISOString(),
+      us_date:date,
+      timing,
       time_note:timingNote(timing),
       category:'earnings',
       symbols:[symbol],
