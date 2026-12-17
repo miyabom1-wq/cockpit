@@ -1,0 +1,71 @@
+name: VANTAGE market panel check
+on:
+  pull_request:
+    paths: ['public/market-desk.js', 'worker/src/services/market-evidence.js', '.github/workflows/market-check.yml']
+  push:
+    branches: [main]
+    paths: ['public/market-desk.js', 'worker/src/services/market-evidence.js', '.github/workflows/market-check.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  panel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Exercise mobile panel in Chrome with offline fixtures
+        run: |
+          cat >public/panel-check.html <<'HTML'
+          <!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+          <script src="./market-desk.js"></script><main></main>
+          <script>
+          const api=async()=>({date:'2026-12-16',rows:[{pair:'HYG/IEF',label:'credit',d5:1,d20:null}]});
+          const root=document.querySelector('main');
+          root.innerHTML=VantageDesk.panel()+VantageDesk.html({},String);
+          const [monitor,calc]=root.querySelectorAll('details');
+          calc.open=true;
+          const form=calc.querySelector('form');
+          for(const [k,v] of Object.entries({capital:1000000,loss:10000,entry:100,stop:98})){
+            form.elements.namedItem(k).value=v;
+          }
+          form.dispatchEvent(new Event('input',{bubbles:true}));
+          const long=form.querySelector('output').textContent.includes('500,000');
+          form.elements.side.value=-1;
+          form.elements.stop.value=104;
+          form.dispatchEvent(new Event('input',{bubbles:true}));
+          const short=form.querySelector('output').textContent.includes('250,000');
+          monitor.open=true;
+          VantageDesk.loadEvidence(monitor).then(()=>{
+            if(long&&short&&monitor.textContent.includes('HYG/IEF')&&monitor.textContent.includes('保留'))
+              document.body.dataset.test='passed';
+          });
+          </script>
+          HTML
+          google-chrome --headless --no-sandbox --disable-gpu --window-size=390,844 --virtual-time-budget=3000 --dump-dom "file://$PWD/public/panel-check.html" > "$RUNNER_TEMP/panel.html"
+          grep -q 'data-test="passed"' "$RUNNER_TEMP/panel.html"
+      - name: Check published Worker build and panel availability
+        if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, re, os, time
+          base='https://vantage-radar.miyab.workers.dev/api/'
+          for i in range(4 if os.environ['GITHUB_EVENT_NAME']=='push' else 1):
+              try:
+                  with urllib.request.urlopen(base+'health',timeout=12) as res:
+                      d=json.load(res)
+                  sha=str(d.get('source_commit',''))
+                  print('Worker',sha if re.fullmatch('[0-9a-f]{7,40}',sha) else 'unverified','ok',d.get('ok') is True)
+                  if os.environ['GITHUB_EVENT_NAME']!='push' or (len(sha)>=7 and os.environ['GITHUB_SHA'].startswith(sha)):break
+              except Exception as e:
+                  print('Health unavailable',type(e).__name__,getattr(e,'code',''))
+                  if getattr(e,'code',0) in (401,403):break
+              if i<3 and os.environ['GITHUB_EVENT_NAME']=='push':time.sleep(20)
+          try:
+              with urllib.request.urlopen(base+'market-evidence',timeout=28) as res:
+                  rows=json.load(res)['rows']
+              print('Market evidence pairs',len(rows),'complete',sum(x.get('d5')!=None and x.get('d20')!=None for x in rows))
+          except Exception as e:print('Panel API unavailable',type(e).__name__,getattr(e,'code',''))
+          PY
