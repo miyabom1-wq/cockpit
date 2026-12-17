@@ -484,7 +484,7 @@ header::after{content:"";position:absolute;right:-38px;top:-58px;width:180px;hei
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="./market-desk.js?build=20261217c"></script>
+<script src="./market-desk.js?build=20261217d"></script>
 <script src="./theme-catalog.js?build=v73.8.28"></script>
 <script>
 const API_BASE=location.hostname==='localhost'?'http://localhost:8787':location.hostname.endsWith('.workers.dev')?location.origin:'https://vantage-radar.miyab.workers.dev';
@@ -1812,7 +1812,7 @@ async function checkSystemStatus(){
   const datasetCards=Object.entries(health.datasets||{}).map(([key,d])=>statusCard(datasetLabels[key]||key,d.last_error?'更新失敗・前回分を表示':!d.available?'取得待ち':d.stale?'更新待ち':'取得済み',`基準 ${d.trade_date||'—'} / 更新 ${dateText(d.updated_at)}${d.last_error?' / '+d.last_error:''}`,d.last_error||d.stale||!d.available?'warn':'good')).join('');
   const cronText=scheduler.last_cron_at?`最終 ${dateText(scheduler.last_cron_at)}・${scheduler.age_minutes??'—'}分前`:'実行記録待ち';
   const cronDetail=scheduler.last_error?`最終エラー ${scheduler.last_error}`:`成功 ${scheduler.counters?.successes||0}・再試行 ${scheduler.counters?.retries||0}`;
-  root.innerHTML=`<div class="system-grid">${statusCard('バックエンド',`正常 · ${health.version||'—'}`,`分析エンジン ${health.engine||'—'} / 作成 ${dateText(health.build_time)} / ${String(health.source_commit||'未記録').slice(0,8)}`,'good')}${statusCard('自動更新',cronAlive?(failures.length?'稼働中・未解決 '+failures.length+'件':'稼働中'):'実行記録を確認',`${cronText} / ${cronDetail}`,cronAlive?(failures.length?'warn':'good'):'bad')}${statusCard('日本株',freshnessText(jp),`確定率 ${jp.close_verification?.ratio??0}%`,freshnessKind(jp))}${statusCard('米国株',freshnessText(us),`確定率 ${us.close_verification?.ratio??0}%`,freshnessKind(us))}${budgetCard}${datasetCards}${statusCard('ユニバース',uniText,proposal.generated_at?`提案更新 ${dateText(proposal.generated_at)}`:'毎営業日18:20頃に提案更新',u.mode==='off'?'warn':'good')}</div><div class="schedule-line">${failures.map(([key,e])=>`<div>${esc(key)} · ${esc(dateText(e.at))} · ${esc(e.error||'再試行待ち')}</div>`).join('')}<b>自動回復：</b>失敗したバッチだけを再試行し、後続バッチは停止しません。日本株は夜間、米国株は引け後午前中まで未完了分を回収します。</div>`;
+  root.innerHTML=`<div class="system-grid">${statusCard('バックエンド',`${health.ok===false?'要確認':'正常'} · ${health.version||'—'}`,`分析エンジン ${health.engine||'—'} / 作成 ${dateText(health.build_time)} / ${String(health.source_commit||'未記録').slice(0,8)} / 信用・資金循環 ${health.market_evidence?'対応':'対応未確認'}`,health.ok===false?'warn':'good')}${statusCard('自動更新',cronAlive?(failures.length?'稼働中・未解決 '+failures.length+'件':'稼働中'):'実行記録を確認',`${cronText} / ${cronDetail}`,cronAlive?(failures.length?'warn':'good'):'bad')}${statusCard('日本株',freshnessText(jp),`確定率 ${jp.close_verification?.ratio??0}%`,freshnessKind(jp))}${statusCard('米国株',freshnessText(us),`確定率 ${us.close_verification?.ratio??0}%`,freshnessKind(us))}${budgetCard}${datasetCards}${statusCard('ユニバース',uniText,proposal.generated_at?`提案更新 ${dateText(proposal.generated_at)}`:'毎営業日18:20頃に提案更新',u.mode==='off'?'warn':'good')}</div><div class="schedule-line">${failures.map(([key,e])=>`<div>${esc(key)} · ${esc(dateText(e.at))} · ${esc(e.error||'再試行待ち')}</div>`).join('')}<b>自動回復：</b>失敗したバッチだけを再試行し、後続バッチは停止しません。日本株は夜間、米国株は引け後午前中まで未完了分を回収します。</div>`;
  }catch(e){
   root.innerHTML=`<div class="status-error">接続確認に失敗しました。${esc(e.message)}</div>`;
  }

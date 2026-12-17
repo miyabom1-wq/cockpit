@@ -88,9 +88,9 @@ window.VantageDesk=(()=>{
   const target=node.querySelector('[data-evidence]');
   target.textContent='米国の確定データを照合中…';
   try{
-   if(!latest||Date.now()-latest.received>1800000){
+   if(!latest||Date.now()-latest.received>(latest.rows.every(r=>r.d5!=null&&r.d20!=null)?1800000:300000)){
     inflight??=api('/api/market-evidence').then(data=>{
-     if(!Array.isArray(data?.rows)||!data.rows.length)throw Error();
+     if(!Array.isArray(data?.rows)||!data.rows.length)throw Error('unsupported');
      latest={...data,received:Date.now()};
     }).finally(()=>{inflight=null});
     await inflight;
@@ -102,7 +102,12 @@ window.VantageDesk=(()=>{
     el.textContent=line;
     target.append(el);
    }
-  }catch{target.textContent='取得できませんでした。閉じて再度開くと再試行します。'}
+  }catch(error){
+   const reason=error?.status===403?'HTTP 403 でアクセスが拒否されました。':
+    error?.status===404||error?.message==='unsupported'?'API が見つからないか応答形式が異なります。Worker の更新状況を確認してください。':
+    error?.status?'取得に失敗しました（HTTP '+error.status+'）。':'通信に失敗しました。接続状況を確認してください。';
+   target.textContent=reason+' 閉じて再度開くと再試行します。';
+  }
  }
  function panel(){
   return '<details class="signal-guide" ontoggle="VantageDesk.loadEvidence(this)"><summary>信用と資金循環 ｜ 米国ETF・金鉱株</summary><div data-evidence style="padding:12px;line-height:1.65;font-size:12px"></div></details>';

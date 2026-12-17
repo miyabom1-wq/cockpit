@@ -59,7 +59,9 @@ jobs:
                   sha=str(d.get('source_commit',''))
                   print('Worker',sha if re.fullmatch('[0-9a-f]{7,40}',sha) else 'unverified','ok',d.get('ok') is True)
                   if os.environ['GITHUB_EVENT_NAME']!='push' or (len(sha)>=7 and os.environ['GITHUB_SHA'].startswith(sha)):break
-              except Exception as e: print('Health unavailable',type(e).__name__,getattr(e,'code',''))
+              except Exception as e:
+                  print('Health unavailable',type(e).__name__,getattr(e,'code',''))
+                  if getattr(e,'code',0) in (401,403):break
               if i<3 and os.environ['GITHUB_EVENT_NAME']=='push':time.sleep(20)
           try:
               with urllib.request.urlopen(base+'market-evidence',timeout=28) as res:
