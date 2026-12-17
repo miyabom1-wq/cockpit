@@ -1,12 +1,12 @@
 {
   "schema": "vantage-jpx-earnings-v1",
-  "generated_at": "2026-12-16T19:00:02.947308Z",
+  "generated_at": "2026-12-17T15:12:53.766970Z",
   "source_page": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/",
   "source_files": [
     {
       "url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
       "label": "",
-      "events": 6,
+      "events": 4,
       "bytes": 30947
     },
     {
@@ -17,30 +17,6 @@
     }
   ],
   "events": [
-    {
-      "symbol": "8956.T",
-      "code": "8956",
-      "name": "NTT都市開発リート投資法人",
-      "date": "2026-12-16",
-      "time": "2026-12-16T14:59:00.000Z",
-      "period": "2026-10-3100:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
-    {
-      "symbol": "8975.T",
-      "code": "8975",
-      "name": "いちごオフィスリート投資法人",
-      "date": "2026-12-16",
-      "time": "2026-12-16T14:59:00.000Z",
-      "period": "2026-10-3100:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
     {
       "symbol": "2678.T",
       "code": "2678",
@@ -5121,8 +5097,8 @@
   "stats": {
     "links_found": 2,
     "files_processed": 2,
-    "raw_rows": 425,
-    "unique_future_events": 425,
+    "raw_rows": 423,
+    "unique_future_events": 423,
     "warnings": []
   }
 }
