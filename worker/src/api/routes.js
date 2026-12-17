@@ -1,3 +1,4 @@
+import { evidence } from '../services/market-evidence.js';
 import { budgetStatus } from '../storage/write-budget.js';
 import { APP_VERSION, BUILD_ID, KV_SCHEMA_VERSION, ENGINE_VERSION, BACKTEST_VERSION, DEPLOYED_AT, SOURCE_COMMIT, BUILD_TIME } from '../config.js';
 import { json } from './http.js';
@@ -20,6 +21,7 @@ import { getSystemAudit } from '../services/system-health.js';
 
 export async function route(request,env){
   const url=new URL(request.url),p=url.pathname;
+  if(p==='/api/market-evidence')return json(await evidence(),200,request);
   if(p==='/api/health'){
     const audit=await getSystemAudit(env);
     const storage_budget=await budgetStatus(env).catch(()=>({available:false}));

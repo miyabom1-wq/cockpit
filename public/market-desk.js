@@ -1,4 +1,4 @@
-/* Observation only. Uses existing snapshots. No requests, orders or persisted positions. */
+/* Observation only. No orders or persisted positions. */
 window.VantageDesk=(()=>{
  const pairs=[['SOX','S&P500'],['Nasdaq','S&P500'],['TOPIX','日経平均'],['韓国KOSDAQ','韓国KOSPI']];
  const ok=x=>x?.assessment_usable===true&&/^\d{4}-\d\d-\d\d$/.test(x.date)&&
@@ -75,6 +75,54 @@ window.VantageDesk=(()=>{
   const caution=gate?.block_new_entries===false?'':gate?.block_new_entries?' ／ 新規抑制中':' ／ ゲート未確認';
   return ['米国の短期環境　'+regime+caution,...rows];
  }
+ let latest=null,inflight=null;
+ function evidenceLines(snapshot=latest){
+  if(!snapshot?.rows?.length||Date.now()-snapshot.received>1800000)return ['未取得・信用と資金循環パネルを開いて更新'];
+  const f=v=>Number.isFinite(v)?fmt(v):'保留';
+  return ['米国 '+snapshot.date+' 基準 ／ 5日（'+snapshot.from5+'比）・20日（'+snapshot.from20+'比）',
+   ...snapshot.rows.map(r=>r.pair+' '+r.label+'　'+f(r.d5)+' ／ '+f(r.d20)),
+   '調整後終値の比率変化。社債ETFは金利感応度も異なるため、信用スプレッド実測値や資金流入額として扱わない。'];
+ }
+ async function loadEvidence(node){
+  if(!node.open)return;
+  const target=node.querySelector('[data-evidence]');
+  target.textContent='米国の確定データを照合中…';
+  try{
+   if(!latest||Date.now()-latest.received>1800000){
+    inflight??=api('/api/market-evidence').then(data=>{
+     if(!Array.isArray(data?.rows)||!data.rows.length)throw Error();
+     latest={...data,received:Date.now()};
+    }).finally(()=>{inflight=null});
+    await inflight;
+   }
+   target.replaceChildren();
+   for(const line of evidenceLines()){
+    const el=document.createElement('div');
+    el.style.cssText='padding:6px 0;border-bottom:1px solid #e0e8eb;font-variant-numeric:tabular-nums';
+    el.textContent=line;
+    target.append(el);
+   }
+  }catch{target.textContent='取得できませんでした。閉じて再度開くと再試行します。'}
+ }
+ function panel(){
+  return '<details class="signal-guide" ontoggle="VantageDesk.loadEvidence(this)"><summary>信用と資金循環 ｜ 米国ETF・金鉱株</summary><div data-evidence style="padding:12px;line-height:1.65;font-size:12px"></div></details>';
+ }
+ function history(bt){
+  if(!bt?.result_usable||bt.using_previous_complete)return [];
+  const lines=[];
+  for(const [m,title] of [['jp','日経平均'],['us','S&P500']]){
+   const s=bt.breadth_study?.[m];
+   if(!s?.groups?.all)continue;
+   lines.push(title+'　'+s.start+' 〜 '+s.end+' ／ 現在の登録 '+s.total+'銘柄');
+   for(const k of ['all','R1','R2','R3','R4','R5','R6','R7','R8']){
+    const x=s.groups[k];
+    if(!x)continue;
+    lines.push((k==='all'?'全対象日':k)+'　'+(x.n<20?'少数につき保留':'平均 '+fmt(x.mean)+' ／ 上昇 '+x.positive+'%')+'　n='+x.n);
+   }
+  }
+  if(lines.length)lines.push('判定日終値から5営業日後の指数変化。現在の登録銘柄で過去を再構成した参考値です。期間重複・生存者バイアスあり。約定、コスト、CFD損益は含みません。');
+  return lines;
+ }
  function size(capital,loss,entry,stop,side){
   if(![capital,loss,entry,stop].every(n=>Number.isFinite(n)&&n>0)||loss>capital||
     ![1,-1].includes(side)||side*(entry-stop)<=0)return null;
@@ -106,5 +154,5 @@ window.VantageDesk=(()=>{
   <output style="display:block;color:var(--teal);font-weight:700" aria-live="polite"></output>
   指数とCFDの価格は異なります。証拠金・取引単位・為替・コストは未反映。急変時の損失は試算を超えます。</form></div></details>`;
  }
- return {participation,breadthHtml,conditions,report,size,html,update,toggle(open){expanded=open}};
+ return {history,evidenceLines,panel,loadEvidence,participation,breadthHtml,conditions,report,size,html,update,toggle(open){expanded=open}};
 })();

@@ -1,3 +1,5 @@
+import { collect, study } from './breadth-study.js';
+import { expectedConfirmedTradingDate } from '../data/calendar.js';
 import { conditionStats } from './condition-stats.js';
 import { readBacktestRuntime } from './backtest-runtime.js';
 import { newMomentumStudy, recordMomentumStudy, summarizeMomentumStudy } from '../engine/momentum-study.js';
@@ -36,7 +38,7 @@ async function queue(env){
 
 function fresh(q,sig){
   return{
-    version:BACKTEST_VERSION,status:'running',signature:sig,queue:q,cursor:0,retry_queue:[],attempts:{},
+    breadth:{jp:{},us:{}},version:BACKTEST_VERSION,status:'running',signature:sig,queue:q,cursor:0,retry_queue:[],attempts:{},
     started_at:nowIso(),updated_at:nowIso(),finished_at:null,errors:[],failures:[],exclusions:[],
     pools:Object.fromEntries(Object.keys(STRATEGIES).map(k=>[k,[]])),symbol_summaries:[]
   };
@@ -45,6 +47,7 @@ function fresh(q,sig){
 function normalizeState(old,snap){
   return{
     ...fresh(snap.queue,snap.signature),...old,version:BACKTEST_VERSION,signature:snap.signature,queue:snap.queue,
+    breadth:old?.breadth??null,
     retry_queue:Array.isArray(old?.retry_queue)?old.retry_queue:[],attempts:old?.attempts&&typeof old.attempts==='object'?old.attempts:{},
     errors:Array.isArray(old?.errors)?old.errors:[],failures:Array.isArray(old?.failures)?old.failures:[],exclusions:Array.isArray(old?.exclusions)?old.exclusions:[],
     pools:old?.pools&&typeof old.pools==='object'?old.pools:Object.fromEntries(Object.keys(STRATEGIES).map(k=>[k,[]])),
@@ -320,17 +323,26 @@ async function fetchBacktestRows(symbol){
   throw last||new Error(`${symbol} history unavailable`);
 }
 
-async function analyzeBacktestItem(env,item,benchCache){
+async function analyzeBacktestItem(env,item,benchCache,breadth){
   const rows=await fetchBacktestRows(item.symbol);
   if(!benchCache[item.market])benchCache[item.market]=await benchmark(env,item.market);
   const result=backtestSeries(rows,benchCache[item.market],item);
   await env.COCKPIT_KV.put(SYMBOL(item.market,item.symbol),JSON.stringify(result));
+  if(breadth)collect(breadth[item.market],rows);
   return result;
 }
 
 async function finalizeCycle(env,s){
   const integrity=integrityFromState(s);s.finished_at=nowIso();s.status=integrity.valid?'complete':'failed';
   let summary=summaryFromState(s,integrity.valid);if(integrity.valid)summary=await freezeSelectiveRules(env,s,summary);
+  if(integrity.valid&&s.breadth){
+    summary.breadth_study={};
+    for(const m of ['jp','us']){
+      const cache=parseJson(await env.COCKPIT_KV.get(BENCH(m)),null);
+      if(cache?.symbol!==benchmarkSymbols(m)[0])continue;
+      summary.breadth_study[m]=study(s.breadth[m],sanitizeBenchmarkRows(cache.rows),s.queue.filter(x=>x.market===m).length,expectedConfirmedTradingDate(m));
+    }
+  }
   await Promise.all([env.COCKPIT_KV.put(STATE,JSON.stringify(s)),env.COCKPIT_KV.put(SUMMARY,JSON.stringify(summary)),env.COCKPIT_KV.delete(PARTIAL)]);
   return summary;
 }
@@ -360,7 +372,7 @@ export async function runBacktestStep(env,count=1,force=false,{scheduled=false}=
       const item=nextWork(s);if(!item)break;processed++;
       const id=itemId(item),attempt=Number(s.attempts[id]||0)+1;s.attempts[id]=attempt;
       try{
-        const result=await analyzeBacktestItem(env,item,benchCache);
+        const result=await analyzeBacktestItem(env,item,benchCache,s.breadth);
         for(const k of Object.keys(STRATEGIES))s.pools[k].push(...(result.strategies[k]?.trades||[]));
         upsertSummary(s,item,result);removeFailure(s,id);removeExclusion(s,id);s.last_success_at=nowIso();s.last_processed=id;
       }catch(error){
