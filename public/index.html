@@ -484,6 +484,7 @@ header::after{content:"";position:absolute;right:-38px;top:-58px;width:180px;hei
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+<script src="./market-desk.js?build=20261217b"></script>
 <script src="./theme-catalog.js?build=v73.8.28"></script>
 <script>
 const API_BASE=location.hostname==='localhost'?'http://localhost:8787':location.hostname.endsWith('.workers.dev')?location.origin:'https://vantage-radar.miyab.workers.dev';
@@ -584,7 +585,26 @@ function eventShortDate(value){
  if(Number.isNaN(d.getTime()))return'';
  return (d.getMonth()+1)+'/'+d.getDate();
 }
+  const horizonStat=(items,lane,h='d5')=>{
+    const vals=items.filter(x=>x.entry_lane===lane).map(x=>x.outcomes?.[h]?.return_pct).filter(v=>v!=null&&String(v).trim()!==''&&Number.isFinite(Number(v))).map(Number).sort((a,b)=>a-b);
+    if(!vals.length)return{n:0,median:null,win_rate:null};const mid=Math.floor(vals.length/2),median=vals.length%2?vals[mid]:(vals[mid-1]+vals[mid])/2;
+    return{n:vals.length,median,win_rate:Math.round(vals.filter(v=>v>0).length/vals.length*100)};
+  };
+function signalReport(sig){
+ if(!Array.isArray(sig?.items))return ['- 実績を取得できませんでした'];
+ const lines=[];
+ for(const market of ['jp','us']){
+  const items=sig.items.filter(x=>x.market===market);
+  for(const lane of ['A','B']){
+   const d=horizonStat(items,lane);
+   if(d.n)lines.push('- '+(market==='jp'?'日本':'米国')+' '+lane+' / 5日中央値 '+pct(d.median)+' / 勝率 '+d.win_rate+'% / n='+d.n);
+  }
+ }
+ return lines.length?lines:['- '+(sig.items.length?'5日結果の確定待ち':'記録なし')];
+}
+function eventEnd(e){return Date.parse(e.event_until||e.time)}
 function eventTimeLabel(e={}){
+ if(e.us_date)return e.us_date+' 米東部日付・'+e.time_note;
  const date=eventShortDate(e.time);
  const note=String(e.time_note||'').trim();
  const detail=note
@@ -1060,6 +1080,7 @@ function eventMatchesMarket(e,m){
  return symbols.some(sym=>marketOf(sym)===m);
 }
 function todayEventHorizon(e){
+ if(e.event_until&&Date.parse(e.time)<=Date.now())return '発表要確認';
  const diff=new Date(e?.time).getTime()-Date.now();
  if(!Number.isFinite(diff))return'';
  if(diff<=24*3600000)return'24h以内';
@@ -1086,7 +1107,7 @@ function todayMacroHtml(st){
  ];
  const items=defs.map(([label,key])=>{
   const x=macro[key]||{freshness_label:'取得できません'};
-  const d=Number(x.change_pct),r5=Number(x.ret5),price=todayMacroPriceText(key,x);
+  const d=x.change_pct==null?NaN:Number(x.change_pct),r5=x.ret5==null?NaN:Number(x.ret5),price=todayMacroPriceText(key,x);
   const move=Number.isFinite(d)?pct(d):'—';
   const five=Number.isFinite(r5)?`5D ${pct(r5)}`:'5D —';
   return `<button type="button" class="today-macro-item" onclick="openMacroChart('${attr(key)}')" title="${attr(key)}をTradingViewで開く"><span class="today-macro-name">${esc(label)}</span><span class="today-macro-value"><span class="today-macro-price">${esc(price)}</span><span class="today-macro-move ${Number.isFinite(d)?cls(d):''}">${move}</span></span><span class="today-macro-5d">${five}</span><span class="today-macro-status" style="display:block;font-size:9px;margin-top:3px;color:${x.assessment_usable?'var(--muted)':'#9b5a00'}">${esc(x.freshness_label||'鮮度未確認')} · ${esc(dateOnly(x.date))}</span></button>`;
@@ -1096,7 +1117,7 @@ function todayMacroHtml(st){
 function todayScheduleHtml(m){
  const now=Date.now(),limit=now+10*86400000;
  const rows=(state.events?.events||[])
-  .filter(e=>{const t=new Date(e?.time).getTime();return Number.isFinite(t)&&t>=now&&t<=limit&&eventMatchesMarket(e,m)})
+  .filter(e=>{const t=new Date(e?.time).getTime();return Number.isFinite(t)&&eventEnd(e)>=now&&t<=limit&&eventMatchesMarket(e,m)})
   .sort((a,b)=>new Date(a.time)-new Date(b.time));
  const in24=rows.filter(e=>new Date(e.time).getTime()<=now+24*3600000).length;
  const shown=rows.slice(0,4);
@@ -1116,9 +1137,11 @@ function renderSummary(m){
  html+=gateHtml(m);
  html+=`<section class="today-context ${kind}"><div class="today-context-main"><b>${context} · ${headline}</b><span>市場 ${esc(ms.label)} · モメンタム ${esc(mm.label)}</span></div><span class="today-context-state ${kind}">${esc(mm.label)}</span></section>`;
  html+=todayMacroHtml(st);
+ if(window.VantageDesk)html+=VantageDesk.breadthHtml(st,esc)+VantageDesk.html(st,esc);
  html+=todayScheduleHtml(m);
  html+='</div>';
  $('stage-summary').innerHTML=html;
+ const desk=$('stage-summary').querySelector('details[oninput]');if(desk&&window.VantageDesk)VantageDesk.update(desk);
 }
 function openMacroChart(name){
  const map={'日経平均':'TVC:NI225','日経先物（CME円建て）':'CME:NIY1!','日経VI':'TVC:JNIV','韓国KOSPI':'KRX:KOSPI','韓国KOSDAQ':'KRX:KOSDAQ','SOX':'NASDAQ:SOX','S&P500':'SP:SPX','Nasdaq':'NASDAQ:IXIC','Dow':'DJ:DJI','VIX':'TVC:VIX','ドル円':'FX:USDJPY','米10年債':'TVC:US10Y','WTI原油':'TVC:USOIL','金':'TVC:GOLD','銀':'TVC:SILVER','BTC':'COINBASE:BTCUSD','ETH':'COINBASE:ETHUSD'};
@@ -1369,6 +1392,8 @@ function renderBacktest(){
   html+=`<div class="bt-card"><div class="bt-card-head"><span class="badge ${key==='A'||key==='C_A'?'A':'B'}">${key.replace('_','→')}</span><span class="bt-card-title">日本 ${esc(x.label||key)}</span><span class="bt-verdict ${v.kind}">${v.label}</span></div><div class="bt-main">${btMetric(m.win_rate,'勝率')}${btMetric(m.expectancy,'期待値')}${btMetric(m.profit_factor,'PF','num')}</div><div class="bt-detail"><span>日本取引 n=${m.trades||0}</span><span>シグナル ${m.signals||0}</span><span>トリガー率 ${pct(m.trigger_rate)}</span><span>中央値 ${pct(m.median_return)}</span><span>平均利益 ${pct(m.avg_win)}</span><span>平均損失 ${pct(m.avg_loss)}</span><span>MAE中央値 ${pct(m.mae_median)}</span><span>MFE中央値 ${pct(m.mfe_median)}</span><span>直近1年 ${pct(r.expectancy)}</span></div>${(us.trades||0)?`<details><summary class="muted">海外リード参考：勝率 ${pct(us.win_rate)} / 期待値 ${pct(us.expectancy)} / PF ${num(us.profit_factor)} / n=${us.trades}</summary></details>`:''}</div>`;
  }
  html+='</div>';
+ const slices=window.VantageDesk?.conditions(d)||[];
+ if(slices.length)html+='<details class="card pad"><summary>市場環境・出来高別の成績</summary><p class="note">既存バックテストの約定分。平均損益と勝率。市場別と出来高別は重複します。上向きは指数5日＋1%以上・20日非負、弱いは5日−1.5%以下または20日−3%以下。その他は欠損を含みます。R区分の検証ではありません。</p>'+slices.map(x=>'<p style="font-size:12px;line-height:1.8">'+esc(x)+'</p>').join('')+'</details>';
  const assumptions=d.assumptions||{};
  html+=`<div class="section-title">検証モデル</div><div class="card pad bt-model"><b>エントリー</b> ${esc(assumptions.entry||'—')}<br><b>見送り</b> シグナル終値から+${assumptions.gap_skip_pct??3}%超のギャップ<br><b>損切り</b> ${esc(assumptions.stop||'—')}<br><b>EXIT</b> ${esc(assumptions.exit||'—')}<br><b>同日順序不明</b> ${esc(assumptions.same_day_ambiguous||'—')}<br><b>コスト</b> 往復${assumptions.round_trip_cost_pct??.15}%控除<br><b>再試行</b> 最大${assumptions.max_retries??3}回 / <b>必要成功率</b> ${assumptions.min_success_rate??90}%</div>`;
  const rows=(d.symbols||[]).filter(x=>(x.trades||0)>=5).sort((a,b)=>(b.expectancy??-99)-(a.expectancy??-99)).slice(0,15);
@@ -1406,14 +1431,14 @@ async function loadEvents(refresh=false){
 }
 function renderEvents(){
  const now=Date.now(),events=(state.events?.events||[]).slice().sort((a,b)=>new Date(a.time)-new Date(b.time));
- const future=events.filter(e=>new Date(e.time)>=now),past=events.filter(e=>new Date(e.time)<now);
+ const future=events.filter(e=>eventEnd(e)>=now),past=events.filter(e=>eventEnd(e)<now);
  let html='<div class="toolbar"><button class="primary small" onclick="loadEvents(true)">決算予定を更新</button><span class="fresh">ウォッチ＋シグナル対象・最大20銘柄</span></div><div class="section-title">今後の重要日程</div><div class="coverage-warning"><b>公式確認＋自動取得＋手動登録</b>：ウォッチとシグナル履歴に存在する銘柄だけを対象にします。自動取得は参考日程のため、売買前に企業IR・証券会社で時刻を確認してください。対象から削除すると自動予定も表示から消えます。</div><div class="card">'+(future.length?future.map(eventRow).join(''):'<div class="empty">対象銘柄の予定を取得できませんでした</div>')+'</div>';
  if(past.length)html+=`<details class="card"><summary class="row"><div class="name">過去分</div><span class="count">${past.length}件</span></summary>${past.map(eventRow).join('')}</details>`;
  $('event-list').innerHTML=html;
 }
 function eventRow(e){
  const diff=new Date(e.time)-Date.now(),days=Math.ceil(diff/86400000),symbols=(e.symbols||[]).map(code).join(' / '),provider=e.source==='provider',sourceLabel=e.source==='official'?'公式確認':provider?'自動取得・要確認':'手動登録';
- return `<div class="row">${e.read_only?'':`<button class="small" aria-label="固定" title="固定" onclick="togglePin('${attr(e.id)}')">${icon('pin',15,e.pinned?'up':'')}</button>`}<div class="grow1"><div class="name">${esc(e.name)}</div><div class="event-time">${esc(eventTimeLabel(e))}</div>${symbols?`<div class="event-symbols">関連 ${esc(symbols)}</div>`:''}<span class="event-source ${e.source==='official'?'':provider?'provider':'manual'}">${sourceLabel}</span></div><div class="event-count">${diff>=0?(days<=1?'24h以内':days+'日'):'完了'}</div>${e.read_only?'':`<button class="small danger" aria-label="削除" title="削除" onclick="deleteEvent('${attr(e.id)}')">${icon('trash',15)}</button>`}</div>`;
+ return `<div class="row">${e.read_only?'':`<button class="small" aria-label="固定" title="固定" onclick="togglePin('${attr(e.id)}')">${icon('pin',15,e.pinned?'up':'')}</button>`}<div class="grow1"><div class="name">${esc(e.name)}</div><div class="event-time">${esc(eventTimeLabel(e))}</div>${symbols?`<div class="event-symbols">関連 ${esc(symbols)}</div>`:''}<span class="event-source ${e.source==='official'?'':provider?'provider':'manual'}">${sourceLabel}</span></div><div class="event-count">${e.event_until&&diff<=0?(eventEnd(e)>=Date.now()?'発表要確認':'予定日経過'):diff>=0?(days<=1?'24h以内':days+'日'):'完了'}</div>${e.read_only?'':`<button class="small danger" aria-label="削除" title="削除" onclick="deleteEvent('${attr(e.id)}')">${icon('trash',15)}</button>`}</div>`;
 }
 function openEventForm(){
  $('modal-title').textContent='重要日程を追加';$('modal-body').innerHTML=`<div class="formgrid"><select id="ev-cat"><option value="macro">マクロ</option><option value="centralbank">中銀</option><option value="earnings">決算</option><option value="material">個別材料</option><option value="other">その他</option></select><input id="ev-name" placeholder="イベント名"><input class="span2" id="ev-time" type="datetime-local"><input class="span2" id="ev-symbols" placeholder="関連銘柄（例 4063.T, NVDA）"><div class="span2 note">日程は手動登録です。関連銘柄を入れるとAIコピー時に未確認銘柄を判別できます。</div><div class="span2 actions"><button class="primary" onclick="addEvent()">追加</button></div></div>`;openModal();
@@ -1456,7 +1481,7 @@ async function copyAI(btn){
    ['日本候補',api('/api/momentum?market=jp'),{market:'jp',rows:[],board:[],risk_gate:{}}],
    ['米国候補',api('/api/momentum?market=us'),{market:'us',rows:[],board:[],risk_gate:{}}],
    ['ウォッチ',api('/api/watchlist'),{items:[]}],
-   ['シグナル実績',api('/api/signal-log?limit=60'),{summary:[]}],
+   ['シグナル実績',api('/api/signal-log?limit=300'),{}],
    ['バックテスト',api('/api/backtest'),{progress:{},integrity:{},strategies:{},selective:{confirmed:[]}}],
    ['重要日程',api('/api/events'),{events:[]}],
    ['保有',api('/api/positions'),{positions:[]}],
@@ -1473,9 +1498,11 @@ async function copyAI(btn){
   state.stage.jp=jp;state.stage.us=us;state.notrade.jp=njp;state.notrade.us=nus;state.momentum.jp=mjp;state.momentum.us=mus;state.watch=w;state.positions=pos;state.events=ev;
   const out=['# VANTAGE モメンタム分析用','目的: 自動売買ではなく、まず現在の市場構造・資金フロー・レジーム・テーマ循環を深く分析し、その後に候補と保有の確認順を整理する。','注意: ウォッチの登録時メモと現在データは分離して記載。重要日程は公式確認・ウォッチ／シグナル対象の自動取得・手動登録を併記。指数ごとの基準日は独立。'];
   if(failures.length)out.push(`\n## 取得警告\n- ${failures.join('\n- ')}\n- 取得できた項目だけでコピーを作成しました。`);
+  if(window.VantageDesk)out.push('\n## 指数比の5日変化率（米国画面のデータ・参考）',...VantageDesk.report(us));
   for(const [label,m,st,nt,mom] of [['日本','jp',jp,njp,mjp],['米国','us',us,nus,mus]]){
    const ms=marketState(st,m),mm=momentumState(nt),gate=st.risk_gate||mom.risk_gate||nt.risk_gate||{};
-   out.push(`\n## ${label}市場\n- 市場地合い: ${ms.label}\n- モメンタム地合い: ${mm.label}\n- リスクゲート: ${gate.label||'通常'} / 新規A・B抑制: ${gate.block_new_entries?'はい':'いいえ'}${(gate.reasons||[]).length?' / '+gate.reasons.join('、'):''}\n- データ: ${st.price_time||st.updated_at||'—'}`);
+   out.push(`\n## ${label}市場\n- 市場地合い: ${ms.label}\n- モメンタム地合い: ${mm.label}\n- リスクゲート: ${gate.label||'判定未取得'} / 新規A・B抑制: ${gate.block_new_entries==null?'未確認':gate.block_new_entries?'はい':'いいえ'}${(gate.reasons||[]).length?' / '+gate.reasons.join('、'):''}\n- データ: ${st.price_time||st.updated_at||'—'}`);
+   if(window.VantageDesk)out.push(...VantageDesk.participation(st).lines.map(x=>'- '+x),'登録銘柄の参加度は上昇比率と25日線超比率の平均。R区分は未検証。確率・売買指示として使用しない。');
    const mac=st.macro||{},mf=macroFreshness(mac);out.push(`- マクロ更新: ${mf.label} / ${mf.detail}`);for(const k of ['日経平均','S&P500','韓国KOSPI','韓国KOSDAQ','SOX','VIX','ドル円'])if(mac[k]){const basis=[mac[k].freshness_label||'鮮度未確認',mac[k].date?'基準 '+mac[k].date:'',mac[k].price_time?'価格時刻 '+mac[k].price_time:''].filter(Boolean).join(' / ');out.push(`- ${k}: ${pct(mac[k].change_pct)} / 5日 ${pct(mac[k].ret5)}${basis?' / '+basis:''}`)}
    for(const lane of mom.board||[]){
     if(!['A','B','C'].includes(lane.key))continue;const limit=lane.key==='C'?3:lane.rows.length;
@@ -1499,12 +1526,14 @@ async function copyAI(btn){
    if(x.memo)out.push(`  - 登録時メモ（現在値ではない）: ${String(x.memo).slice(0,180)}`);
    if(x.legacy_status)out.push(`  - 旧管理状態「${x.legacy_status}」は追跡中へ移行済み。実保有は保有☑のみを参照。`);
   }
-  out.push('\n## シグナル実績');for(const s of sig.summary||[]){const d5=s.horizons?.d5;if(d5)out.push(`- ${s.label}: 5日中央値${pct(d5.median)} / 勝率${d5.win_rate}% / n=${d5.n}`)}
+  out.push('\n## シグナル実績（直近最大300件）',...signalReport(sig));
   out.push('\n## 登録銘柄バックテスト');const btp=bt.progress||{},bti=bt.integrity||{};out.push(`- 集計状態: ${bt.status||'running'} / 利用可: ${bt.result_usable?'はい':'いいえ'} / 成功 ${btp.success||0} / 対象外 ${btp.excluded||0} / 取得失敗 ${btp.failed??btp.errors??0} / 再試行 ${btp.retrying||0} / 全${btp.total||0} / 成功率 ${bti.success_rate??'—'}%`);if(bt.result_usable){for(const [k,x] of Object.entries(bt.strategies||{})){const m=x.metrics||{};if(m.trades)out.push(`- ${x.label||k}: 勝率${m.win_rate}% / 期待値${pct(m.expectancy)} / PF${m.profit_factor} / n=${m.trades} / 直近1年${pct(x.recent_metrics?.expectancy)}`)}}else out.push(`- 判定保留: ${bti.reason||'集計が不完全です'}。バックテスト成績と厳選条件は売買判断に使用しない。`);
+   const slices=window.VantageDesk?.conditions(bt)||[];
+   if(slices.length)out.push('\n## 条件別の平均損益（従来の指数5日・20日区分、その他は欠損含む。出来高区分と重複。R区分の検証ではない）',...slices);
    out.push('\n## 厳選バックテスト条件');if(bt.result_usable){for(const r of bt.selective?.confirmed||[])out.push(`- ${r.market==='jp'?'日本':'米国'} ${r.strategy.replace('_','→')}: ${(r.labels||[]).join(' + ')} / 最終試験 勝率${r.test?.win_rate}% / 期待値${pct(r.test?.expectancy)} / PF${r.test?.profit_factor} / n=${r.test?.trades}`);if(!(bt.selective?.confirmed||[]).length)out.push('- 確認済み厳選条件なし')}else out.push('- 集計不完全のため厳選条件を作成・使用しない');
-   out.push('\n## 10日以内の重要日程（公式確認＋自動取得＋手動登録）');const limit=Date.now()+10*86400000,future=(ev.events||[]).filter(x=>new Date(x.time)>=Date.now()).sort((a,b)=>new Date(a.time)-new Date(b.time)),near=future.filter(x=>new Date(x.time)<=limit),later=future.filter(x=>new Date(x.time)>limit&&new Date(x.time)<=Date.now()+30*86400000);
+   out.push('\n## 10日以内の重要日程（公式確認＋自動取得＋手動登録）');const limit=Date.now()+10*86400000,future=(ev.events||[]).filter(x=>eventEnd(x)>=Date.now()).sort((a,b)=>new Date(a.time)-new Date(b.time)),near=future.filter(x=>new Date(x.time)<=limit),later=future.filter(x=>new Date(x.time)>limit&&new Date(x.time)<=Date.now()+30*86400000);
   if(!near.length)out.push('- 公式確認・自動取得・手動登録ともになし。決算予定や重要材料がないことを意味しない。');
-  const covered=new Set();for(const e of future)for(const sym of e.symbols||[])covered.add(String(sym).toUpperCase());for(const e of near)out.push(`- ${e.name}: ${eventTimeLabel(e)}${(e.symbols||[]).length?' / 関連 '+e.symbols.map(code).join('・'):''}`);if(later.length)out.push(`- 10日超の確認済み日程: ${later.map(e=>e.name+' '+eventTimeLabel(e)).join(' / ')}`)
+  const covered=new Set();for(const e of near)for(const sym of e.symbols||[])covered.add(String(sym).toUpperCase());for(const e of near)out.push(`- ${e.name}: ${eventTimeLabel(e)}${(e.symbols||[]).length?' / 関連 '+e.symbols.map(code).join('・'):''}`);if(later.length)out.push(`- 10日超の確認済み日程: ${later.map(e=>e.name+' '+eventTimeLabel(e)).join(' / ')}`)
   const prioritySymbols=new Set([...heldSymbols]);for(const mom of [mjp,mus])for(const lane of mom.board||[])if(['A','B'].includes(lane.key))for(const r of lane.rows||[])prioritySymbols.add(String(r.symbol).toUpperCase());
   const uncovered=[...prioritySymbols].filter(sym=>!covered.has(sym));if(uncovered.length)out.push(`- 10日以内の日程未確認（保有・A/B）: ${uncovered.map(code).join('、')}。企業IR・証券会社で別途確認必須。`);
   out.push('\n## 依頼\n個別銘柄の選定や保有判断より先に、現在の市場全体で「何が起きているか」を深く分析してください。出力は次の順序を優先してください。\n1. 市場構造: 日米指数、SOX、KOSPI/KOSDAQ、VIX、ドル円、市場差RS、出来高から、全面リスクオフ・局所的デレバレッジ・セクターローテーション・通常調整などを区別し、根拠と反証材料を示す。\n2. 資金フローとテーマ循環: 世界横断テーマを比較し、どこから資金が抜け、どこへ移っているかを分析する。調整・崩壊・修復・発芽を区別し、特に先行市場と遅行市場の関係を読む。\n3. 現在位置: 急落初期、投げ、価格発見、底固め、反転前夜、再加速など、現在がどの局面に近いかをデータから推論する。断定できない場合は複数仮説を残す。\n4. 今後のシナリオ: 強気・中立・弱気の主要シナリオを示し、それぞれの成立条件・否定条件を具体化する。\n5. 監視条件: 次に相場観を変更するシグナルを、SOX、市場差RS、出来高、25MA、VIX、韓国市場など取得済みデータに即して具体的に示す。\n6. 候補: その後にA/B/Cを確認する。A/Bがなければ無理に3〜5本へ絞らず「新規候補なし」とする。環境ゲート停止中のA/Bを新規候補へ昇格させない。\n7. 保有: 最後に扱う。個別保有株を長く列挙するより、現在の市場環境に対するポートフォリオ全体のテーマ集中、共通リスク、相関、矛盾を優先して評価する。必要な銘柄だけ個別に触れる。\n\n日足トレンドレジームと短期セットアップを混同せず、現在データと登録時メモも混同しないでください。市場ごとの基準日を尊重し、休場差による遅行調整を同じショックとして二重評価しないでください。上方乖離やRSI高値だけを売却・新規禁止の根拠にしないでください。拡張度は値幅リスク、モメンタム状態は方向・品質として区別し、新規はストップ幅とサイズ、保有はトレンド損傷を評価してください。HOLDでも市場ゲートや信用需給の制約は別に確認してください。データが足りない論点は推測で埋めず、何が不足しているか明示してください。');
@@ -1974,11 +2003,6 @@ const finite = v => v != null && Number.isFinite(Number(v));
   const phaseOf=x=>x.phase||(x.active?'active':finite(x.outcomes?.d5?.return_pct)?'complete':'tracking');
   const phaseLabel=x=>phaseOf(x)==='active'?'チャート確認候補':phaseOf(x)==='complete'?'5日結果確定':'過去シグナル・5日観測中';
   const phaseKind=x=>phaseOf(x)==='active'?'live':phaseOf(x)==='complete'?'done':'wait';
-  const horizonStat=(items,lane,h='d5')=>{
-    const vals=items.filter(x=>x.entry_lane===lane).map(x=>x.outcomes?.[h]?.return_pct).filter(finite).map(Number).sort((a,b)=>a-b);
-    if(!vals.length)return{n:0,median:null,win_rate:null};const mid=Math.floor(vals.length/2),median=vals.length%2?vals[mid]:(vals[mid-1]+vals[mid])/2;
-    return{n:vals.length,median,win_rate:Math.round(vals.filter(v=>v>0).length/vals.length*100)};
-  };
   const signalKpi=(label,s)=>{const ready=s.n>0,kind=ready?(s.median>0?'good':''):'wait';return`<div class="signal-kpi ${kind}"><div class="v">${ready?pct(s.median):'—'}</div><div class="k">${label}・5日中央値</div><div class="sub">${ready?'勝率 '+s.win_rate+'% ・ 確定'+s.n+'件':'5日結果なし・蓄積中'}</div></div>`};
   const signalSectionNew=(title,items)=>{let h=`<div class="section-title">${title} ${items.length}件</div>`;return h+(items.length?items.map(signalCardNew).join(''):'<div class="empty">該当なし</div>')};
 
@@ -2252,7 +2276,7 @@ async function startVantageFinal(){
 <script src="./reliability-sync.js?build=v73.8.28"></script>
 <script src="./event-resilience.js?build=v73.8.28"></script>
 <script src="./navigation.js?build=v73.8.28"></script>
-<script src="./events-ui.js?build=weekly-events-20260923"></script>
+<script src="./events-ui.js?build=weekly-events-20261217"></script>
 <script>startVantageFinal();</script>
 </body>
 </html>

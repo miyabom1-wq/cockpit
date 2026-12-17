@@ -43,8 +43,31 @@ export function macroFreshness(name,value,now=new Date()){
   const priceTime=Date.parse(value?.price_time||''),valid=value?.price!=null&&Number.isFinite(Number(value.price))&&Number(value.price)>0;
   let status=!valid?'MISSING':!value?.date||(expected&&value.date<expected)?'STALE':'CURRENT';
   if(status==='CURRENT'&&(!Number.isFinite(priceTime)||priceTime>+now+5*60000||(live&&+now-priceTime>60*60000)||(closeTime&&priceTime<closeTime-20*60000)))status='STALE';
+  // A new US date may appear before the regular session (especially VIX).
+  // Never substitute an indicative quote for the previous close.
+  let label=null;
+  if(US.has(name)&&valid&&value.date){
+    const session=expectedTradingDate('us',now);
+    if(value.date>expected){
+      status='STALE';
+      label=value.date>session?'米国時間外・参考値':'寄付後の確認待ち';
+    }else if(value.date===expected&&Number.isFinite(priceTime)){
+      const offset=isUsDst(new Date(expected+'T12:00:00Z'))?4:5;
+      const midnight=Date.parse(expected+'T00:00:00Z')+offset*3600000;
+      if(priceTime<midnight+9.5*3600000||priceTime>=midnight+24*3600000){
+        status='STALE';
+        label='米国時間外・参考値';
+      }else if(status==='CURRENT'&&!live&&priceTime>midnight+16.5*3600000){
+        if(name==='VIX'){
+          status='STALE';
+          label='米国時間外・参考値';
+        }else label='引け後配信・取引日一致';
+      }
+    }
+    if(priceTime>+now+5*60000||!Number.isFinite(priceTime))label='時刻不整合・参考値';
+  }
   return {data_status:status,assessment_usable:status==='CURRENT',expected_trade_date:expected,
-    freshness_label:status==='MISSING'?'取得できません':status==='STALE'?'更新遅延・参考値':live?'場中・遅延配信':'直近終値',
+    freshness_label:label?label:status==='MISSING'?'取得できません':status==='STALE'?'更新遅延・参考値':live?'場中・遅延配信':'直近終値',
     calendar_note:KR.has(name)?'韓国の臨時・祝日休場は配信元時刻の確認が必要':null};
 }
 export function annotateMacro(items={},now=new Date()){
