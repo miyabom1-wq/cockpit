@@ -1,58 +1,22 @@
 {
   "schema": "vantage-jpx-earnings-v1",
-  "generated_at": "2026-12-18T15:08:08.293576Z",
+  "generated_at": "2026-12-21T17:59:41.987067Z",
   "source_page": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/",
   "source_files": [
     {
       "url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
       "label": "",
-      "events": 2,
+      "events": 0,
       "bytes": 30947
     },
     {
       "url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
       "label": "",
-      "events": 436,
+      "events": 435,
       "bytes": 48334
     }
   ],
   "events": [
-    {
-      "symbol": "2315.T",
-      "code": "2315",
-      "name": "CAICADIGITAL",
-      "date": "2026-12-18",
-      "time": "2026-12-18T14:59:00.000Z",
-      "period": "2026-10-3100:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
-    {
-      "symbol": "3476.T",
-      "code": "3476",
-      "name": "投資法人みらい",
-      "date": "2026-12-18",
-      "time": "2026-12-18T14:59:00.000Z",
-      "period": "2026-10-3100:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
-    {
-      "symbol": "6905.T",
-      "code": "6905",
-      "name": "コーセル",
-      "date": "2026-12-18",
-      "time": "2026-12-18T14:59:00.000Z",
-      "period": "2027-05-2000:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
     {
       "symbol": "3160.T",
       "code": "3160",
@@ -5277,8 +5241,8 @@
   "stats": {
     "links_found": 2,
     "files_processed": 2,
-    "raw_rows": 438,
-    "unique_future_events": 438,
+    "raw_rows": 435,
+    "unique_future_events": 435,
     "warnings": []
   }
 }
