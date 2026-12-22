@@ -1,6 +1,6 @@
 {
   "schema": "vantage-jpx-earnings-v1",
-  "generated_at": "2026-12-21T17:59:41.987067Z",
+  "generated_at": "2026-12-22T15:58:44.858637Z",
   "source_page": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/",
   "source_files": [
     {
@@ -12,23 +12,11 @@
     {
       "url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
       "label": "",
-      "events": 435,
+      "events": 434,
       "bytes": 48334
     }
   ],
   "events": [
-    {
-      "symbol": "3160.T",
-      "code": "3160",
-      "name": "大光",
-      "date": "2026-12-21",
-      "time": "2026-12-21T14:59:00.000Z",
-      "period": "2027-05-3100:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
     {
       "symbol": "4716.T",
       "code": "4716",
@@ -5241,8 +5229,8 @@
   "stats": {
     "links_found": 2,
     "files_processed": 2,
-    "raw_rows": 435,
-    "unique_future_events": 435,
+    "raw_rows": 434,
+    "unique_future_events": 434,
     "warnings": []
   }
 }
