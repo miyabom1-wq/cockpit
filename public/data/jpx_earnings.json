@@ -1,6 +1,6 @@
 {
   "schema": "vantage-jpx-earnings-v1",
-  "generated_at": "2026-12-22T15:58:44.858637Z",
+  "generated_at": "2026-12-23T15:52:51.874196Z",
   "source_page": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/",
   "source_files": [
     {
@@ -12,35 +12,11 @@
     {
       "url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
       "label": "",
-      "events": 434,
+      "events": 432,
       "bytes": 48334
     }
   ],
   "events": [
-    {
-      "symbol": "4716.T",
-      "code": "4716",
-      "name": "日本オラクル",
-      "date": "2026-12-22",
-      "time": "2026-12-22T14:59:00.000Z",
-      "period": "2027-05-3100:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
-    {
-      "symbol": "9253.T",
-      "code": "9253",
-      "name": "スローガン",
-      "date": "2026-12-22",
-      "time": "2026-12-22T14:59:00.000Z",
-      "period": "2027-02-2800:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
     {
       "symbol": "2354.T",
       "code": "2354",
@@ -5229,8 +5205,8 @@
   "stats": {
     "links_found": 2,
     "files_processed": 2,
-    "raw_rows": 434,
-    "unique_future_events": 434,
+    "raw_rows": 432,
+    "unique_future_events": 432,
     "warnings": []
   }
 }
