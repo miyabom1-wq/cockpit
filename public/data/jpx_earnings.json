@@ -1,6 +1,6 @@
 {
   "schema": "vantage-jpx-earnings-v1",
-  "generated_at": "2026-12-24T15:46:45.571240Z",
+  "generated_at": "2026-12-25T15:50:29.687971Z",
   "source_page": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/",
   "source_files": [
     {
@@ -12,59 +12,11 @@
     {
       "url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
       "label": "",
-      "events": 429,
+      "events": 425,
       "bytes": 48334
     }
   ],
   "events": [
-    {
-      "symbol": "4465.T",
-      "code": "4465",
-      "name": "ニイタカ",
-      "date": "2026-12-24",
-      "time": "2026-12-24T14:59:00.000Z",
-      "period": "2027-05-3100:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
-    {
-      "symbol": "7068.T",
-      "code": "7068",
-      "name": "フィードフォースグループ",
-      "date": "2026-12-24",
-      "time": "2026-12-24T14:59:00.000Z",
-      "period": "2027-05-3100:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
-    {
-      "symbol": "8227.T",
-      "code": "8227",
-      "name": "しまむら",
-      "date": "2026-12-24",
-      "time": "2026-12-24T14:59:00.000Z",
-      "period": "2027-02-2000:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
-    {
-      "symbol": "8276.T",
-      "code": "8276",
-      "name": "平和堂",
-      "date": "2026-12-24",
-      "time": "2026-12-24T14:59:00.000Z",
-      "period": "2027-02-2000:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
     {
       "symbol": "2742.T",
       "code": "2742",
@@ -5169,8 +5121,8 @@
   "stats": {
     "links_found": 2,
     "files_processed": 2,
-    "raw_rows": 429,
-    "unique_future_events": 429,
+    "raw_rows": 425,
+    "unique_future_events": 425,
     "warnings": []
   }
 }
