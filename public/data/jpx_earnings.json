@@ -1,6 +1,6 @@
 {
   "schema": "vantage-jpx-earnings-v1",
-  "generated_at": "2026-12-29T16:38:47.638277Z",
+  "generated_at": "2026-12-30T16:18:47.316863Z",
   "source_page": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/",
   "source_files": [
     {
@@ -12,23 +12,11 @@
     {
       "url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
       "label": "",
-      "events": 401,
+      "events": 400,
       "bytes": 48334
     }
   ],
   "events": [
-    {
-      "symbol": "2935.T",
-      "code": "2935",
-      "name": "ピックルスホールディングス",
-      "date": "2026-12-29",
-      "time": "2026-12-29T14:59:00.000Z",
-      "period": "2027-02-2800:00:00",
-      "source_name": "JPX 決算発表予定日",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx",
-      "source_label": "",
-      "sheet": "List"
-    },
     {
       "symbol": "2789.T",
       "code": "2789",
@@ -4833,8 +4821,8 @@
   "stats": {
     "links_found": 2,
     "files_processed": 2,
-    "raw_rows": 401,
-    "unique_future_events": 401,
+    "raw_rows": 400,
+    "unique_future_events": 400,
     "warnings": []
   }
 }
