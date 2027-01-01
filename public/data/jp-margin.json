@@ -6,7 +6,7 @@
     "source_url": "https://www.jpx.co.jp/markets/statistics-equities/margin/tvdivq0000001rnl-att/20261229_mtall.pdf",
     "status": "official-jpx-daily"
   },
-  "generated_at": "2027-01-01T00:40:04+09:00",
+  "generated_at": "2027-01-02T00:59:33+09:00",
   "items": {
     "1301.T": {
       "daily": {
@@ -269404,7 +269404,7 @@
     "margin_restriction_source": "https://www.jpx.co.jp/markets/equities/margin-reg/index.html",
     "special_notice_count": 0,
     "special_notice_source": "https://www.jpx.co.jp/markets/equities/margin-daily/01.html",
-    "updated_at": "2027-01-01T00:40:04+09:00"
+    "updated_at": "2027-01-02T00:59:33+09:00"
   },
   "schema": "jp-margin-v2",
   "source": {
